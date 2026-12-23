@@ -1,10 +1,12 @@
 # Rohu
 
-**Can a chess engine use the relationships between pieces to decide what to search, and uncertainty to decide where to spend another simulation?**
+Rohu is a **research project exploring graph-based chess intelligence and uncertainty-guided search**.
 
-Rohu explores that question with three playable UCI engines. **0.8 is the strongest player in these tests.** G4 and G5 are the graph research engines. G5 makes the reasoning easiest to inspect, down to the attackers of a square, the value models’ disagreement and the visits each move received.
+Two questions drive the experiments. Can a graph of attacks, defenses, pins and x-rays help a chess engine recognize promising moves? When several moves look plausible, can entropy and disagreement between models predict where extra search will help?
 
-[Build and play](#build-and-play) · [Worked position](engines/g5/HOW_IT_WORKS.md) · [Experiments](#what-the-experiments-show) · [Development history](#development-history)
+**G4 and G5** test these ideas against **Rohu 0.8**, the classical baseline and strongest player in the matches so far. The graph improved move prediction in the initial study. The playing-strength benefit of entropy remains an open question. All three engines are playable, and the match records let you check the results yourself.
+
+[Experiments](#what-the-experiments-show) · [Worked position](engines/g5/HOW_IT_WORKS.md) · [Build](#build-and-play) · [Play against Rohu](#play-on-a-graphical-board) · [Development history](#development-history)
 
 | Engine | How it chooses moves | Where to start |
 |---|---|---|
@@ -82,13 +84,23 @@ python -m venv .venv
 .\.venv\Scripts\python.exe tools\check.py
 ```
 
-Choose one launcher in your UCI client. For clients that require an executable, use the virtual environment’s Python executable with `-u` and the absolute path to the corresponding `uci.py`.
+### Play on a graphical board
+
+After the [Windows build](#build-and-play), install a UCI chess GUI such as [En Croissant](https://encroissant.org/docs/getting-started). The GUI draws the board and handles your moves. Rohu runs locally and plays the other side.
+
+1. Open **Engines** and add a local engine. Browse to one of the files below, starting from the `rohu` folder. Repeat to register all three.
+2. Start a game against the computer. Choose a human for White and **Rohu G5** for Black, or reverse the colors to have Rohu move first.
+3. Try **10 minutes plus 5 seconds per move**. Move a piece on the board and wait for Rohu’s reply. Switch to **0.8** for a tougher opponent.
 
 | Engine | Launcher |
 |---|---|
 | 0.8 | `engines\classic\rohu.exe` |
-| G4 | `engines\g4\Rohu-G4.cmd` |
-| G5 | `engines\g5\Rohu-G5.cmd` |
+| G4 | `engines\g4\Rohu-G4.exe` |
+| G5 | `engines\g5\Rohu-G5.exe` |
+
+Keep the executables in their build folders. The G4 and G5 launchers use the adjacent Python scripts, native libraries, trained weights and the project’s `.venv`. If an executable is missing, rerun `.\build.cmd` from `rohu`.
+
+### Try UCI from the terminal
 
 To try G5, run `.\engines\g5\Rohu-G5.cmd` and enter these lines. Wait for `bestmove` before entering `quit`.
 

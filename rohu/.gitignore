@@ -1,0 +1,66 @@
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.vs/
+.vscode/
+.idea/
+*.user
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local snapshots, training corpora and scratch output
+/.rohu-local/
+/data/
+/build/
+**/cache/
+**/matches/
+**/tuning/
+**/labels*.jsonl
+**/unc*.jsonl
+*.log
+*.tmp
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.bin
+!/engines/g4/g4.bin
+!/engines/g5/g5.bin
+!/engines/g4/g4.pt
+
+# Native build products
+cmake-build-*/
+.zig-cache/
+zig-out/
+*.exe
+*.dll
+*.lib
+*.o
+*.obj
+*.d
+*.pdb
+*.ilk
+*.a
+*.so
+*.dylib
+/engines/classic/rohu
+/engines/classic/graph_check
+
+# New matches are written here. Saved research lives in experiments/.
+/engines/*/games.pgn
+/engines/*/win-vs-08*.pgn
+/engines/*/results.md
+/engines/*/*.json

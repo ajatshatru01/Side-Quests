@@ -14,7 +14,7 @@
 
 ## Verify a build
 
-After the [standard build](../README.md#build-and-play), run these commands from the repository root.
+After the [standard build](../README.md#build-and-play), run these commands from the `rohu/` project directory.
 
 ```powershell
 .\.venv\Scripts\python.exe tools\check.py
@@ -34,7 +34,7 @@ The extra checks compare C++ and PyTorch outputs, exercise terminal positions, s
 
 ## Play a new paired match
 
-From the repository root, run the following after a standard build.
+From the `rohu/` project directory, run the following after a standard build.
 
 ```powershell
 $python = (Resolve-Path .\.venv\Scripts\python.exe).Path
@@ -58,7 +58,7 @@ Each opening contributes two games with reversed colors. The referee counts thre
 
 The released weights support play, match experiments and validation without the original training corpus. The large training shards, caches, legacy checkpoints and teacher executable are excluded. Full retraining requires separately supplied data. Run training scripts from their engine directory in a separate working copy because they write model files.
 
-- **G4** uses `data/seed.json` and six `data/base/labels0.jsonl` through `labels5.jsonl` shards at the repository root. Rows follow the validation schema. The seed is a JSON array and each shard has one row per line. `prepare.py` separates held-out opening groups and builds feature caches. `train.py` fine-tunes the shipped `g4.pt` and exports `g4.bin`. This starts from the released checkpoint, so it cannot reproduce the original pretraining run.
+- **G4** uses `data/seed.json` and six `data/base/labels0.jsonl` through `labels5.jsonl` shards at the `rohu/` project directory. Rows follow the validation schema. The seed is a JSON array and each shard has one row per line. `prepare.py` separates held-out opening groups and builds feature caches. `train.py` fine-tunes the shipped `g4.pt` and exports `g4.bin`. This starts from the released checkpoint, so it cannot reproduce the original pretraining run.
 - **G5** uses six additional shards under `data/extra/`. With the base data available, `expand.py` and `uncertainty_data.py` take a Stockfish path and generate extra positions and uncertainty labels respectively. `train.py` fits the two independently initialized value models. `train.py risk` fits and calibrates the risk model. `pack.py` combines those outputs with the G4 backbone into `g5.bin`.
 
 The public validation set has been inspected during development. Evaluate new claims on fresh opening groups.

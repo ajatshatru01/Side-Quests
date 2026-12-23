@@ -1,0 +1,20 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+set "py=%~dp0.venv\Scripts\python.exe"
+if not exist "%py%" (
+  echo Create .venv and install requirements.txt first. See README.md.
+  exit /b 1
+)
+pushd engines\classic
+"%py%" -m ziglang c++ -std=c++17 -O3 -march=x86_64_v3 -Isrc src\main.cpp src\attacks.cpp src\zobrist.cpp src\board.cpp src\movegen.cpp src\eval.cpp src\fragility.cpp src\tt.cpp src\search.cpp src\datagen.cpp src\perft.cpp src\uci.cpp -o rohu.exe
+if errorlevel 1 exit /b 1
+popd
+call engines\g4\build.cmd rohu4 search || exit /b 1
+call engines\g5\build.cmd rohu5 search || exit /b 1
+if /i "%~1"=="research" (
+  call engines\g4\build.cmd inputs inputs || exit /b 1
+  call engines\g5\build.cmd summaries summaries || exit /b 1
+  call engines\g5\build.cmd graphbench graphbench || exit /b 1
+)
+echo Built Rohu 0.8, G4 and G5.

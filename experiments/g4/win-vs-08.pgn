@@ -1,0 +1,12 @@
+[Event "Rohu G4 baseline"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2.2"]
+[White "Rohu 0.8"]
+[Black "Rohu G4"]
+[Result "0-1"]
+[Opening "Benoni"]
+[Termination "CHECKMATE"]
+[TimeControl "2.0+0.03"]
+
+1. d4 Nf6 2. c4 c5 3. d5 e6 4. Nc3 exd5 5. cxd5 Qb6 6. Nf3 d6 7. e4 a6 8. Bd3 Be7 9. O-O Bg4 10. h3 Bxf3 11. Qxf3 Nbd7 12. Na4 Qb4 13. Bc2 c4 14. a3 Qb5 15. Nc3 Qb6 16. Rb1 Rc8 17. Be3 Qa5 18. Rbd1 O-O 19. Qg3 Ne5 20. Bd4 Nfd7 21. f4 Ng6 22. f5 Nge5 23. Ba4 Nf6 24. Bc2 Nfd7 25. Ne2 Qb5 26. Rfe1 Rfe8 27. Nf4 Nf6 28. b3 c3 29. b4 Qc4 30. Re3 Qa2 31. Rxc3 Qxc2 32. Rxc2 Rxc2 33. Re1 h5 34. h4 Rc4 35. Qe3 Nfg4 36. Qd2 Bxh4 37. Rf1 Bg5 38. Kh1 Rec8 39. Kg1 Rc2 40. Qe1 Bxf4 41. Bxe5 Bxe5 42. Kh1 Nh2 43. Rg1 Nf3 44. Qe3 Nxg1 45. Qxg1 Rc1 46. f6 Rxg1+ 47. Kxg1 gxf6 48. Kf2 Rc1 49. a4 h4 50. b5 axb5 51. axb5 Bg3+ 52. Kf3 Be5 53. Kg4 Bg3 54. b6 Be5 55. Kxh4 Rb1 56. Kg4 Rxb6 57. Kf3 Rb1 58. Ke2 Rb2+ 59. Ke3 Rxg2 60. Kf3 Rg3+ 61. Ke2 Ra3 62. Kd2 Bc3+ 63. Kd3 Be5+ 64. Kc4 Rc3+ 65. Kb4 Rc5 66. Kb3 Rc3+ 67. Kb4 Rc1 68. Ka4 Rb1 69. Ka3 Rb2 70. Ka4 b5+ 71. Ka5 b4 72. Kb5 b3 73. Kc4 Rb1 74. Kd3 b2 75. Ke3 Ra1 76. Kd3 b1=Q+ 77. Ke3 Qg1+ 78. Ke2 Qf1+ 79. Ke3 Qf4+ 80. Kd3 Qg3+ 81. Kc4 Qc3+ 82. Kb5 Qc5# 0-1

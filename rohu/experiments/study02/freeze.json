@@ -1,0 +1,62 @@
+{
+  "frozen_utc": "2026-12-29T08:23:23.798310+00:00",
+  "pairs": 2400,
+  "workers": 2,
+  "A_scale": 1000,
+  "B_scale": 1111,
+  "strength": [
+    300,
+    0
+  ],
+  "order": 6189,
+  "hash_mib": 8,
+  "cap_ms": 500,
+  "clock_ms": [
+    2000,
+    30
+  ],
+  "book_seed": 207016,
+  "bootstrap_seed": 2020702,
+  "python": "3.13.4",
+  "numpy": "2.3.0",
+  "chess": "1.11.2",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "cpu_count": 12,
+  "os": "Windows-11-10.0.26300-SP0",
+  "pilot": {
+    "scales": [
+      980,
+      1200,
+      1101
+    ],
+    "ratios": [
+      1.0614656629772927,
+      0.9604298746303948,
+      1.0130264840766028
+    ],
+    "final_scale": 1111,
+    "validation_sd": 0.24644914178625066,
+    "validation_flags": 0,
+    "approx_pairs_for_10elo": 2304,
+    "fixed_node_agreements": 40
+  },
+  "hashes": {
+    "research/studies/02-clock/analysis.py": "ff213ca272b68e037d39585e0844380f1e20ac0da6072dddcee452ea2cc99964",
+    "research/studies/02-clock/build.cmd": "6c5a286b5a315b0e9e4562440a80626e9af7b742e4a6e701f3c078799cc6210d",
+    "research/studies/02-clock/evaluation.py": "1e8b218dfa1ecb4cc850711870773981bb4c2a7882189f158bcbc0f0a65654b2",
+    "research/studies/02-clock/openings.py": "4fcd20d5effc29fed7c67bfb7d50afef1d1e70f5bdc65cf2799f0a217e9d12e5",
+    "research/studies/02-clock/run.py": "73bc658bd4d400b205aaa20c27cb6e5bc87981b950cbe94dc73932b1b6e3e37b",
+    "research/studies/02-clock/design.md": "d26e671d338e9f5d4da29b5652d69700581048eab1fdae669c043c4aa2ef1bef",
+    "experiments/study02/G7-study02.exe": "d6f089d2870671faba8d6ac5381526593805366adae9eb1fb8ab0899cf1bd4b9",
+    "experiments/study02/book.json": "ff1ecd50b5a1b94860999c7e6139c0c930cff431b69fb2e65867885cea0f6991",
+    "experiments/study02/pilot.json": "628d9314c789fca3122da169b29703e40b4aa0401ba03ca5cbc31f451f7ac293",
+    "experiments/study02/pilot.jsonl.gz": "df601da15665f1725ba992a27ff36948c95c7cbdfdb91bfe1ed61fed824ce3ad",
+    "experiments/study02/pilot-results.json": "5a5238188f364d2f0c7aa690a93ff6170a547f841504bac311c4df7284cdb362",
+    "engines/g7/main.cpp": "f2f7d7d4e203d5c8b809e1e010c3a96432a74633fd0c0487db102f058ba395c5",
+    "engines/g7/voc.hpp": "d1909f59aaa5e8864b4c6c623281beef47c6e6a981e812d23e6508f8a07a3ac3",
+    "engines/g7/tournament.py": "dced18ab8e779df09061b95faf87346adecf5835702e44c8020553adc051d9f0",
+    "engines/g6/joint.f32": "1afbbedbb99b5f8b2af55176d4ea504a93b8acaa3f9ef6dd23491651a5d66cca",
+    "engines/classic/src/search.cpp": "489ccf95958a12294dc4b88b6c92f956c802cd6e53fe4d21545a4203d799a88d",
+    "research/protocols/02-clock.md": "167a838f8838debf8c734197390d38fb3193407e6b051e37b72fb5603170b7b7"
+  }
+}

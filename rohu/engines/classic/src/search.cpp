@@ -1180,6 +1180,9 @@ SearchResult go(Board& board, const SearchLimits& limits, bool print_uci) {
             eval::EntropyMetrics ent = eval::compute_entropy(board);
             print_telemetry(root_frag, ent, time_mult, ctx.lmr_frag_delta, rerank, ctx);
         }
+#ifdef ROHU_STUDY02
+        write_line("info string totalnodes " + std::to_string(result.nodes));
+#endif
         write_line("bestmove " + result.best_move.to_uci());
     }
     return result;

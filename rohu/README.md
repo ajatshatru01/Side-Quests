@@ -1,5 +1,9 @@
 # Rohu
 
+[Research index](research/README.md) · [Evidence across generations](research/history.md) · [Pre-search computation study](research/studies/01-presearch/README.md)
+
+**[Study 02](research/studies/02-clock/README.md)** found that G7's learned clock policy scored 51.80% (+12.53 Elo) against the same G7 with calibrated constant scaling over 4,800 games at 2 seconds plus 30 ms. It spent 0.55% more time and met the planned 1% matching criterion.
+
 Rohu is a **research project exploring graph-based chess intelligence and uncertainty-guided search**.
 
 Two questions drive the experiments. Can a graph of attacks, defenses, pins and x-rays help a chess engine recognize promising moves? When several moves look plausible, can entropy and disagreement between models predict where extra search will help?

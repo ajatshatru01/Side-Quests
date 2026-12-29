@@ -10,8 +10,14 @@ namespace joint {
 #include "voc.hpp"
 static Config cfg{Hybrid,0,96,0,0,-1,defaultOrder,1650,250,defaultEntropy,defaultGain,defaultRisk,2000,1000};
 static int cap=500, strength=300, diagnostics=0;
+#ifdef ROHU_STUDY02
+static int baseScale=1000;
+#endif
 struct Option { const char* name; int* value; int lo,hi; };
 static Option options[] = {
+#ifdef ROHU_STUDY02
+    {"BaseScale",&baseScale,500,2000},
+#endif
     {"MaxMoveTime",&cap,0,600000}, {"VoCStrength",&strength,0,700},
     {"Order",&cfg.order,0,50000}, {"Diagnostics",&diagnostics,0,1}
 };
@@ -55,6 +61,9 @@ void play(Board& b,SearchLimits limits){
     const auto left=limits.time_left_ms, inc=std::max<I>(0,limits.inc_ms);
     const int horizon=limits.movestogo>0?limits.movestogo:30;
     double base=std::max(1.,double(left)/horizon+.75*inc);
+#ifdef ROHU_STUDY02
+    base*=baseScale/1000.;
+#endif
     if(cap) base=std::min(base,cap/1.5);
     // Approximate the smaller search budget at 600 effective nodes per clock ms.
     double nodes=limits.max_nodes?double(limits.max_nodes):600.*base;

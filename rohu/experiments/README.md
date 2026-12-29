@@ -1,5 +1,9 @@
 # Reproducing the Rohu experiments
 
+[Study 02](../research/studies/02-clock/README.md) documents the 4,800-game clock experiment. Its [data directory](study02) includes the frozen manifest, pilot, full per-move records, PGNs and summary statistics.
+
+See the [research register](../research/history.md) for the complete sequence through G7 and the [research index](../research/README.md) for theory, references and follow-up studies.
+
 [Project overview](../README.md) · [0.8 ablations](classic/strength_08.md) · [G4 report](g4/results.md) · [G5 report](g5/results.md)
 
 ## Inspect the evidence

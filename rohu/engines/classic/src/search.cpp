@@ -125,6 +125,7 @@ struct RootLine {
 };
 
 struct SearchContext {
+    const int* root_order = nullptr;
     Square own_pivot = SQ_NONE, enemy_pivot = SQ_NONE;
     int ordered = 0, extended = 0;
     bool entropy_active = false;
@@ -376,6 +377,8 @@ int negamax(Board& board, SearchContext& ctx, int depth, int alpha, int beta, in
     int scores[MAX_MOVES];
     for (int i = 0; i < list.count; ++i) {
         scores[i] = score_move(board, list[i], tt_move, ply);
+        if (ply == 0 && ctx.root_order && scores[i] < SCORE_KILLER_2)
+            scores[i] += ctx.root_order[list[i].from() * 64 + list[i].to()];
         if (ply == 0 && ctx.opts.graph_order && list[i] != tt_move) {
             // Retain hash, promotion and killer priority. Prefer captures of
             // attacked pivots and quiet escapes of our own attacked pivot.
@@ -1012,6 +1015,7 @@ const SearchOptions& options() {
 SearchResult go(Board& board, const SearchLimits& limits, bool print_uci) {
     SearchContext ctx;
     ctx.cancel = limits.cancel;
+    ctx.root_order = limits.root_order;
     ctx.start_time = Clock::now();
     ctx.opts = g_options;
     if (ctx.opts.adaptive_entropy) ctx.opts.selective_entropy = true;

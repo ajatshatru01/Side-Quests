@@ -44,6 +44,8 @@ struct SearchOptions {
 };
 
 struct SearchLimits {
+    // Optional quiet root ordering hints indexed by from * 64 + to.
+    const int* root_order = nullptr;
     int max_depth = MAX_PLY - 1;
     std::int64_t movetime_ms = -1;
     std::int64_t time_left_ms = -1;

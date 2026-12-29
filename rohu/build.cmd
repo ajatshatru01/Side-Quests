@@ -14,9 +14,12 @@ call engines\g4\build.cmd rohu4 search || exit /b 1
 call engines\g5\build.cmd rohu5 search || exit /b 1
 "%py%" -m ziglang cc -O2 tools\uci_launcher.c -o engines\g4\Rohu-G4.exe || exit /b 1
 copy /y engines\g4\Rohu-G4.exe engines\g5\Rohu-G5.exe >nul || exit /b 1
+call engines\g6\build.cmd || exit /b 1
+call engines\g7\build.cmd || exit /b 1
 if /i "%~1"=="research" (
+  call engines\g6\build.cmd embed || exit /b 1
   call engines\g4\build.cmd inputs inputs || exit /b 1
   call engines\g5\build.cmd summaries summaries || exit /b 1
   call engines\g5\build.cmd graphbench graphbench || exit /b 1
 )
-echo Built Rohu 0.8, G4 and G5.
+echo Built Rohu 0.8, G4, G5, G6 and G7.

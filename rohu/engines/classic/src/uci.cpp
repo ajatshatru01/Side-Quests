@@ -5,6 +5,9 @@
 #include "movegen.hpp"
 #include "perft.hpp"
 #include "search.hpp"
+#ifdef ROHU_JOINT
+#include "joint_uci.hpp"
+#endif
 
 #if defined(_WIN32) && defined(__GLIBCXX__) && !defined(_GLIBCXX_HAS_GTHREADS)
 #define ROHU_WIN_THREAD
@@ -23,6 +26,11 @@ namespace uci {
 namespace {
 
 void cmd_uci() {
+#ifdef ROHU_JOINT
+    joint::identify();
+    std::cout << "option name Hash type spin default 8 min 1 max 64\nuciok\n" << std::flush;
+    return;
+#endif
     std::cout << "id name Rohu 0.8\n"
               << "id author Rohu Project\n"
               // Fast-Tier search options
@@ -102,6 +110,9 @@ void cmd_setoption(std::istringstream& iss) {
     SearchOptions opts = search::options();
     eval::EntropyOptions eopts = eval::entropy_options();
     int iv = 0;
+#ifdef ROHU_JOINT
+    if (parse_int(value, iv) && joint::configure(name, iv)) return;
+#endif
 
     if (name == "Hash" && parse_int(value, iv)) {
         opts.hash_mb = iv;
@@ -253,7 +264,13 @@ struct Worker {
 #else
     std::thread thread;
 #endif
-    void run() { search::go(position, limits, true); }
+    void run() {
+#ifdef ROHU_JOINT
+        joint::play(position, limits);
+#else
+        search::go(position, limits, true);
+#endif
+    }
     void start(const Board& board, SearchLimits request) {
         position = board;
         limits = request;

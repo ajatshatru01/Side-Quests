@@ -1,0 +1,916 @@
+{
+  "details": {
+    "constant": {
+      "initial": 0.7304386645555496,
+      "ratios": [
+        0.9860711815781329,
+        1.018113383130748
+      ]
+    },
+    "shuffle": {
+      "initial": -0.004105761647224426,
+      "ratios": [
+        0.9862153443337125,
+        1.0159508231404202
+      ]
+    }
+  },
+  "calibration": [
+    {
+      "i": 64,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1177.258,
+      "control": 1150.4935999999998
+    },
+    {
+      "i": 64,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 892.3166999999999,
+      "control": 897.9165
+    },
+    {
+      "i": 65,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 946.1425,
+      "control": 980.9187
+    },
+    {
+      "i": 65,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 945.6361999999998,
+      "control": 957.7604
+    },
+    {
+      "i": 66,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 825.5183,
+      "control": 754.0227999999998
+    },
+    {
+      "i": 66,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1410.6343999999997,
+      "control": 1409.3098
+    },
+    {
+      "i": 67,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1235.1309,
+      "control": 1234.4252999999999
+    },
+    {
+      "i": 67,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1260.9563000000003,
+      "control": 1262.1770999999999
+    },
+    {
+      "i": 68,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1021.0646999999999,
+      "control": 1039.0967
+    },
+    {
+      "i": 68,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 959.1269000000002,
+      "control": 922.8949000000001
+    },
+    {
+      "i": 69,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1015.0316999999998,
+      "control": 1045.6304
+    },
+    {
+      "i": 69,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1075.7205999999999,
+      "control": 1110.0041999999999
+    },
+    {
+      "i": 70,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1046.4080999999996,
+      "control": 995.1893
+    },
+    {
+      "i": 70,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1121.5101,
+      "control": 1099.9347999999995
+    },
+    {
+      "i": 71,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1144.0526,
+      "control": 1194.7937
+    },
+    {
+      "i": 71,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1187.584,
+      "control": 1158.0771999999997
+    },
+    {
+      "i": 72,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1019.8215999999999,
+      "control": 1003.6263999999998
+    },
+    {
+      "i": 72,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1084.4129000000003,
+      "control": 1051.9986999999996
+    },
+    {
+      "i": 73,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1220.9474,
+      "control": 1219.1509999999998
+    },
+    {
+      "i": 73,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1024.6897000000001,
+      "control": 1020.3408
+    },
+    {
+      "i": 74,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1192.7646999999997,
+      "control": 1178.7175000000004
+    },
+    {
+      "i": 74,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 860.1983,
+      "control": 918.4395
+    },
+    {
+      "i": 75,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 836.6824000000001,
+      "control": 893.7312
+    },
+    {
+      "i": 75,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 797.7960999999998,
+      "control": 824.5616000000002
+    },
+    {
+      "i": 76,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 897.2492,
+      "control": 915.7937000000002
+    },
+    {
+      "i": 76,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 829.9357999999999,
+      "control": 787.8530999999998
+    },
+    {
+      "i": 77,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1051.634,
+      "control": 1066.5617
+    },
+    {
+      "i": 77,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 722.7851,
+      "control": 724.7150000000001
+    },
+    {
+      "i": 78,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1180.0477999999998,
+      "control": 1135.5600999999997
+    },
+    {
+      "i": 78,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1441.9759999999997,
+      "control": 1444.1956
+    },
+    {
+      "i": 79,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 774.2919000000002,
+      "control": 750.4818
+    },
+    {
+      "i": 79,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 610.0497,
+      "control": 653.2515000000001
+    },
+    {
+      "i": 80,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1216.6517999999996,
+      "control": 1206.3223999999998
+    },
+    {
+      "i": 80,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 758.6541000000001,
+      "control": 713.6730000000001
+    },
+    {
+      "i": 81,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1263.7717999999995,
+      "control": 1284.3258
+    },
+    {
+      "i": 81,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1038.3155000000002,
+      "control": 1058.6481
+    },
+    {
+      "i": 82,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1429.3891,
+      "control": 1423.2545999999998
+    },
+    {
+      "i": 82,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1085.6552000000001,
+      "control": 1055.8749999999998
+    },
+    {
+      "i": 83,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1047.2705999999998,
+      "control": 1084.7571000000003
+    },
+    {
+      "i": 83,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 883.1711,
+      "control": 920.0519999999999
+    },
+    {
+      "i": 84,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1018.7418999999996,
+      "control": 1006.7614
+    },
+    {
+      "i": 84,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1144.7743999999996,
+      "control": 1123.9373999999998
+    },
+    {
+      "i": 85,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1120.9476,
+      "control": 1094.9849
+    },
+    {
+      "i": 85,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1079.1106999999995,
+      "control": 1128.0097
+    },
+    {
+      "i": 86,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1018.9174999999997,
+      "control": 1012.8939000000001
+    },
+    {
+      "i": 86,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1168.5755000000001,
+      "control": 1136.1163999999997
+    },
+    {
+      "i": 87,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1024.8392999999999,
+      "control": 1042.7241
+    },
+    {
+      "i": 87,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 896.8146000000002,
+      "control": 916.3613999999999
+    },
+    {
+      "i": 88,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 823.2461000000002,
+      "control": 813.3606999999998
+    },
+    {
+      "i": 88,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 760.1885000000001,
+      "control": 748.4838
+    },
+    {
+      "i": 89,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1267.2780000000005,
+      "control": 1284.8389000000006
+    },
+    {
+      "i": 89,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1005.0838000000001,
+      "control": 1020.6549999999997
+    },
+    {
+      "i": 90,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 976.0607,
+      "control": 975.044
+    },
+    {
+      "i": 90,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 934.5416,
+      "control": 943.9608
+    },
+    {
+      "i": 91,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 950.3354999999999,
+      "control": 949.5660000000001
+    },
+    {
+      "i": 91,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 878.5719999999999,
+      "control": 931.1851
+    },
+    {
+      "i": 92,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1348.8900000000003,
+      "control": 1333.1336999999994
+    },
+    {
+      "i": 92,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1236.6828,
+      "control": 1230.8046999999997
+    },
+    {
+      "i": 93,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 807.9453999999998,
+      "control": 877.7949999999998
+    },
+    {
+      "i": 93,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1266.7204,
+      "control": 1243.4520000000005
+    },
+    {
+      "i": 94,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 982.6345000000001,
+      "control": 936.9008999999999
+    },
+    {
+      "i": 94,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1179.4305999999997,
+      "control": 1165.1259
+    },
+    {
+      "i": 95,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1039.2272000000003,
+      "control": 1051.4285999999997
+    },
+    {
+      "i": 95,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1056.8897000000002,
+      "control": 1099.1915000000001
+    },
+    {
+      "i": 96,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1191.3937000000003,
+      "control": 1160.0916999999995
+    },
+    {
+      "i": 96,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1057.2563,
+      "control": 1011.6147000000001
+    },
+    {
+      "i": 97,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1064.8540000000003,
+      "control": 1043.6811
+    },
+    {
+      "i": 97,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1234.0076999999999,
+      "control": 1201.9659000000001
+    },
+    {
+      "i": 98,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1485.1185,
+      "control": 1482.3584000000003
+    },
+    {
+      "i": 98,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1029.2721,
+      "control": 1027.7500999999997
+    },
+    {
+      "i": 99,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1002.9713999999999,
+      "control": 1026.296
+    },
+    {
+      "i": 99,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 974.5559999999999,
+      "control": 1011.3116
+    },
+    {
+      "i": 100,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 574.148,
+      "control": 519.3408
+    },
+    {
+      "i": 100,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1223.4921000000002,
+      "control": 1202.7900999999997
+    },
+    {
+      "i": 101,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 806.9602,
+      "control": 858.4198
+    },
+    {
+      "i": 101,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 817.7399999999997,
+      "control": 821.9620000000001
+    },
+    {
+      "i": 102,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 925.6616000000001,
+      "control": 932.7489
+    },
+    {
+      "i": 102,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1074.3906000000002,
+      "control": 1080.3114999999998
+    },
+    {
+      "i": 103,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1198.0143000000003,
+      "control": 1205.562
+    },
+    {
+      "i": 103,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1369.7364000000002,
+      "control": 1369.0456999999997
+    },
+    {
+      "i": 104,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 792.5762,
+      "control": 785.1106
+    },
+    {
+      "i": 104,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 571.1536,
+      "control": 557.2918
+    },
+    {
+      "i": 105,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 281.07529999999997,
+      "control": 316.9555
+    },
+    {
+      "i": 105,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 275.2764,
+      "control": 313.2151
+    },
+    {
+      "i": 106,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 938.3786,
+      "control": 943.8806000000001
+    },
+    {
+      "i": 106,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 747.1995999999999,
+      "control": 772.7743
+    },
+    {
+      "i": 107,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 624.6079000000001,
+      "control": 618.9062000000001
+    },
+    {
+      "i": 107,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 889.7769000000001,
+      "control": 869.0603000000002
+    },
+    {
+      "i": 108,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 996.6087,
+      "control": 1004.4795999999999
+    },
+    {
+      "i": 108,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 993.6019999999999,
+      "control": 946.8774000000001
+    },
+    {
+      "i": 109,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1016.1225,
+      "control": 1022.7800000000002
+    },
+    {
+      "i": 109,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1378.6480999999999,
+      "control": 1367.8717000000001
+    },
+    {
+      "i": 110,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 439.8982,
+      "control": 451.273
+    },
+    {
+      "i": 110,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 842.0635000000001,
+      "control": 790.9684000000001
+    },
+    {
+      "i": 111,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1122.0524999999998,
+      "control": 1123.6081000000004
+    },
+    {
+      "i": 111,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 845.7018999999998,
+      "control": 886.6632999999998
+    },
+    {
+      "i": 112,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1096.6403999999998,
+      "control": 1061.0964
+    },
+    {
+      "i": 112,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 806.5763999999999,
+      "control": 762.4100999999998
+    },
+    {
+      "i": 113,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 667.2946999999999,
+      "control": 680.3556
+    },
+    {
+      "i": 113,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 999.0462000000002,
+      "control": 1005.0407999999998
+    },
+    {
+      "i": 114,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 871.0562,
+      "control": 826.5061999999998
+    },
+    {
+      "i": 114,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1041.9957000000004,
+      "control": 1013.4168999999999
+    },
+    {
+      "i": 115,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1288.4084000000003,
+      "control": 1289.95
+    },
+    {
+      "i": 115,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 462.0262,
+      "control": 492.63149999999996
+    },
+    {
+      "i": 116,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 510.35879999999986,
+      "control": 549.8364000000001
+    },
+    {
+      "i": 116,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 867.4747999999997,
+      "control": 866.7244000000002
+    },
+    {
+      "i": 117,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1044.0164,
+      "control": 1064.4939
+    },
+    {
+      "i": 117,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 820.0916,
+      "control": 805.6927000000001
+    },
+    {
+      "i": 118,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1049.6527,
+      "control": 995.1790000000003
+    },
+    {
+      "i": 118,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 988.1979,
+      "control": 993.9707999999998
+    },
+    {
+      "i": 119,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1013.5819999999999,
+      "control": 1065.1725
+    },
+    {
+      "i": 119,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 719.5990000000002,
+      "control": 753.0271999999998
+    },
+    {
+      "i": 120,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 931.7720999999999,
+      "control": 972.4491
+    },
+    {
+      "i": 120,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 904.9584999999997,
+      "control": 936.3061000000005
+    },
+    {
+      "i": 121,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1323.8867,
+      "control": 1317.4171999999999
+    },
+    {
+      "i": 121,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1096.4996999999996,
+      "control": 1156.8777
+    },
+    {
+      "i": 122,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 475.87970000000007,
+      "control": 495.5674000000001
+    },
+    {
+      "i": 122,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1043.8712,
+      "control": 1019.9689000000001
+    },
+    {
+      "i": 123,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1107.5324,
+      "control": 1101.0088999999998
+    },
+    {
+      "i": 123,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1467.8166999999999,
+      "control": 1468.9999000000007
+    },
+    {
+      "i": 124,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 914.5814000000003,
+      "control": 897.547
+    },
+    {
+      "i": 124,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1192.542,
+      "control": 1173.9938999999997
+    },
+    {
+      "i": 125,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 949.6517999999999,
+      "control": 997.9981
+    },
+    {
+      "i": 125,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1280.4503000000002,
+      "control": 1306.3912
+    },
+    {
+      "i": 126,
+      "arm": "constant",
+      "offset": -0.075,
+      "actual": 1250.8905,
+      "control": 1221.2232999999999
+    },
+    {
+      "i": 126,
+      "arm": "shuffle",
+      "offset": -0.075,
+      "actual": 1112.6605,
+      "control": 1111.4865000000004
+    },
+    {
+      "i": 127,
+      "arm": "constant",
+      "offset": 0.075,
+      "actual": 1013.1881999999998,
+      "control": 1065.5427
+    },
+    {
+      "i": 127,
+      "arm": "shuffle",
+      "offset": 0.075,
+      "actual": 1183.0082000000002,
+      "control": 1188.8283999999999
+    }
+  ]
+}

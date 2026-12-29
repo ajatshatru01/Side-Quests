@@ -1,0 +1,416 @@
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1-0"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bd3 Nbd7 7. O-O Nc5 8. Be3 Bg4 9. Nf3 Nxd3 10. cxd3 Rc8 11. d4 Rxc3 12. bxc3 Nxe4 13. Qa4+ Qd7 14. Qxd7+ Bxd7 15. Rac1 a5 16. c4 a4 17. d5 e6 18. Rb1 Bc8 19. Rb4 exd5 20. Rxa4 dxc4 21. Rxc4 Nc5 22. Ng5 Be7 23. Re1 Kf8 24. Rd4 h6 25. Ne4 Nxe4 26. Rxe4 Be6 27. Ra4 Kg8 28. Ra7 Bf8 29. Bb6 Bd5 30. Re8 Bc6 31. Rd8 f6 32. Bc7 d5 33. Bb6 Kf7 34. Raa8 Rg8 35. Rac8 g6 36. Bc5 Bxc5 37. Rxg8 d4 38. Rh8 Ke6 39. Rxh6 d3 40. Rd8 Be4 41. Rhh8 Be7 42. Rd4 Ke5 43. Rxe4+ Kxe4 44. Re8 d2 45. Rxe7+ Kd3 46. Rd7+ Ke2 47. h4 f5 48. Re7+ Kd3 49. Rd7+ Ke2 50. f3 f4 51. Re7+ Kd3 52. Rd7+ Ke2 53. Re7+ Kd3 54. Kh2 d1=Q 55. Rd7+ Kc2 56. Rxd1 Kxd1 57. Kh3 Ke2 58. Kg4 Kf2 59. Kxf4 Kxg2 60. Kg5 Kg3 61. Kxg6 Kxh4 62. f4 Kg3 63. f5 Kf3 64. f6 b5 65. f7 Ke4 66. f8=Q Kd5 67. Qb4 Kc6 68. Kf6 Kc7 69. Qxb5 Kd6 70. a4 Kc7 71. a5 Kd6 72. a6 Kc7 73. Ke7 Kc8 74. Qb7# 1-0
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "1"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1/2-1/2"]
+[Termination "INSUFFICIENT_MATERIAL"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Bg5 e5 7. Bxf6 Qxf6 8. Nd5 Qd8 9. Nf3 Be6 10. Bc4 b5 11. Bd3 Nd7 12. O-O Nf6 13. c3 Nxd5 14. exd5 Bd7 15. Qc2 g6 16. a4 bxa4 17. Nd2 Be7 18. Ne4 O-O 19. Rad1 Qc7 20. Qd2 Qb7 21. c4 Rad8 22. Rfe1 Rfe8 23. h3 Bf5 24. Qc2 Qb3 25. Qc1 Qb6 26. Qc2 Qb4 27. Qc1 a5 28. Qa1 Rb8 29. Re2 Bxe4 30. Rxe4 Qxb2 31. Qxa4 Qb3 32. Qxb3 Rxb3 33. c5 f5 34. Ree1 e4 35. Ba6 e3 36. fxe3 Bh4 37. Re2 dxc5 38. d6 Rbxe3 39. Rxe3 Rxe3 40. Bb5 a4 41. Bxa4 c4 42. d7 c3 43. Rc1 Kg7 44. Kh2 f4 45. Bb5 f3 46. gxf3 Rxf3 47. Rc2 h5 48. Kg2 Rg3+ 49. Kh2 Re3 50. Kg2 Bd8 51. Bc4 h4 52. Rf2 Rg3+ 53. Kf1 Rxh3 54. Rf7+ Kh6 55. Bb3 Rd3 56. Ba4 h3 57. Rf8 Bc7 58. Rc8 h2 59. Kg2 Rd2+ 60. Kh1 Be5 61. d8=Q Rxd8 62. Rxd8 g5 63. Re8 Bf4 64. Rh8+ Kg6 65. Bc2+ Kf7 66. Rxh2 Bxh2 67. Kxh2 Kf6 68. Kg3 Ke5 69. Kg4 Kd4 70. Kxg5 Ke3 71. Bd1 c2 72. Bxc2 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1-0"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nxd5 Nxd5 5. cxd5 Qxd5 6. Nf3 Bg7 7. e3 O-O 8. Bd3 Bg4 9. O-O Bxf3 10. Qxf3 Qxf3 11. gxf3 Nc6 12. Be4 e5 13. dxe5 Bxe5 14. Rd1 Rad8 15. Bd2 Rfe8 16. Rac1 Re6 17. Be1 Red6 18. Rxd6 cxd6 19. Bd5 Bxb2 20. Rb1 Ne7 21. Rxb2 Nxd5 22. Rxb7 a6 23. Ra7 h5 24. Rxa6 h4 25. Kg2 f5 26. a4 f4 27. e4 Nc7 28. Rc6 Ne6 29. e5 Ng5 30. Rxd6 h3+ 31. Kf1 Rxd6 32. exd6 Kf7 33. a5 Nxf3 34. d7 Ke7 35. a6 Nxh2+ 36. Ke2 Ng4 37. a7 h2 38. a8=Q Kxd7 39. Qh8 Ne5 40. f3 g5 41. Qxh2 g4 42. fxg4 f3+ 43. Kf1 Nc4 44. Qf4 Nd6 45. Bb4 Nb7 46. g5 Kc8 47. g6 Nd8 48. g7 Kb7 49. g8=Q Nc6 50. Qgf7+ Ne7 51. Qxe7+ Ka6 52. Qc4+ Kb6 53. Qec7# 1-0
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "2"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1-0"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 d5 4. Nxd5 Nxd5 5. cxd5 Qxd5 6. Nf3 Bg7 7. Bf4 Nc6 8. e3 Qa5+ 9. Qd2 Qxd2+ 10. Nxd2 O-O 11. Rc1 Be6 12. Bc4 Bxc4 13. Rxc4 Rac8 14. Nf3 Rfd8 15. O-O a5 16. Re1 h6 17. h3 e6 18. a4 Rd5 19. Rcc1 e5 20. dxe5 Rd3 21. Rcd1 Rb3 22. Rb1 Rb4 23. b3 Re8 24. Rec1 Kh7 25. Rc5 Kg8 26. h4 h5 27. Rd5 Re7 28. Bg3 Kh7 29. Ng5+ Kg8 30. f4 Rb6 31. Be1 Ra6 32. Rbd1 Rb6 33. R1d3 Nb4 34. Rd8+ Bf8 35. R3d7 Nc6 36. Rxe7 Nxe7 37. Bxa5 Rxb3 38. e6 f6 39. Ne4 Nc6 40. Nxf6+ Kg7 41. Ne8+ Kh6 42. Rd5 Nxa5 43. Rxa5 Rxe3 44. Re5 Rxe5 45. fxe5 Be7 46. Nxc7 Bxh4 47. Nd5 Kg7 48. Kf1 Kf8 49. Nf4 Bg5 50. Nd5 Bh4 51. Nf4 g5 52. Ng6+ Ke8 53. Ke2 b6 54. Ke3 Be1 55. Ke4 Bb4 56. Kd5 g4 57. Kc6 Bc3 58. Kd5 g3 59. Nh4 Be1 60. Nf5 Bf2 61. e7 Kd7 62. e6+ Ke8 63. a5 Bc5 64. a6 Bxe7 65. a7 b5 66. a8=Q+ Bd8 67. Qc8 h4 68. Qd7+ Kf8 69. Qxd8# 1-0
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nc3 Nd7 5. Nf3 b5 6. a3 a5 7. Bd3 Bxd3 8. Qxd3 b4 9. Ne2 bxa3 10. Qxa3 e6 11. Qd3 Ne7 12. O-O g6 13. Bg5 Bg7 14. Qc3 O-O 15. Nf4 Ra6 16. Rad1 h6 17. Bxe7 Qxe7 18. Rfe1 a4 19. Nd3 a3 20. Nb4 Rb6 21. bxa3 c5 22. dxc5 Qxc5 23. Qxc5 Nxc5 24. Nd4 Ra8 25. Re3 Ne4 26. c4 Bxe5 27. cxd5 Bxh2+ 28. Kf1 Ng5 29. g3 Rd6 30. Kg2 Bxg3 31. fxg3 exd5 32. Nb5 Re6 33. Nxd5 Rc8 34. Rxe6 Rc2+ 35. Kh1 fxe6 36. Ne3 Ra2 37. Rd8+ Kg7 38. Rd7+ Kf8 39. Ng4 Ne4 40. Nxh6 Nxg3+ 41. Kg1 Ne2+ 42. Kf1 Ke8 43. Ra7 Ng3+ 44. Ke1 Nf5 45. Ng4 Kf8 46. a4 Rb2 47. Nf6 Rb1+ 48. Kf2 Rb2+ 49. Kf3 Rb4 50. Nc7 Nd4+ 51. Ke3 Nf5+ 52. Kd3 Rd4+ 53. Kc3 Rd6 54. a5 e5 55. Ne4 Rc6+ 56. Kd3 Nd4 57. a6 Rc1 58. Ra8+ Kf7 59. a7 Rd1+ 60. Kc4 Ra1 61. Kc5 Ke7 62. Nd5+ Kf7 63. Rh8 Ne6+ 64. Kb6 Nf8 65. Kb7 Rb1+ 66. Nb6 Ra1 67. Nc4 Kg7 68. Rh1 Rxh1 69. a8=Q Re1 70. Kc7 Ne6+ 71. Kd6 Nf4 72. Kxe5 Nd3+ 73. Kd4 Nf4 74. Qe8 Rd1+ 75. Ke3 Ng2+ 76. Kf2 Rb1 77. Qe7+ Kh6 78. Kxg2 Rb8 79. Qh4+ Kg7 80. Qf6+ Kh7 81. Qf7+ Kh6 82. Qf4+ Kh7 83. Qxb8 g5 84. Qc7+ Kg6 85. Qd6+ Kh7 86. Qe7+ Kg6 87. Qd6+ Kh7 88. Qe7+ Kg6 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "3"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 c6 2. d4 d5 3. e5 Bf5 4. Nf3 Na6 5. c3 Nc7 6. Be2 Ne6 7. O-O Rc8 8. Nh4 Bg6 9. Nxg6 hxg6 10. Bg4 Qd7 11. Bf3 Nh6 12. g4 g5 13. Be3 g6 14. Qd2 Bg7 15. Bxg5 Nxg5 16. Qxg5 O-O 17. Nd2 Rcd8 18. Rad1 e6 19. Rfe1 Rfe8 20. c4 b5 21. c5 a5 22. a3 a4 23. h4 Qe7 24. Qxe7 Rxe7 25. Nf1 Rf8 26. Ne3 f6 27. exf6 Rxf6 28. Be2 Rf4 29. g5 Nf5 30. Nxf5 exf5 31. Bxb5 Rxe1+ 32. Rxe1 Bxd4 33. Re8+ Kf7 34. Bxc6 Bxf2+ 35. Kg2 Bxc5 36. Rc8 Ke6 37. Rg8 Rxh4 38. Rxg6+ Ke5 39. Rg8 Rg4+ 40. Kh3 Bd4 41. Bxa4 Bxb2 42. Bb5 Bxa3 43. g6 Kf6 44. Ra8 Bd6 45. Ra6 Ke5 46. Be8 d4 47. Ra5+ Ke4 48. Bd7 Rg3+ 49. Kh4 Rg1 50. Kh3 d3 51. g7 Rg3+ 52. Kh4 Rxg7 53. Bxf5+ Ke3 54. Bxd3 Be7+ 55. Kh5 Kxd3 56. Ra7 Rg5+ 57. Kh6 Re5 58. Kg6 Re1 59. Rc7 Kd4 60. Kf7 Bc5 61. Kg6 Rg1+ 62. Kf6 Rc1 63. Kg6 Ke4 64. Rd7 Kf3 65. Rd8 Rg1+ 66. Kf6 Rf1 67. Rd7 Be3 68. Kg6 Rg1+ 69. Kf7 Rc1 70. Kg6 Rg1+ 71. Kf7 Ra1 72. Kg6 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. cxd5 exd5 6. Nf3 O-O 7. Qb3 Nc6 8. Rd1 Na5 9. Qc2 Be6 10. g3 Nc6 11. Bg2 h6 12. Bf4 Nb4 13. Qb3 Bf5 14. Rc1 c5 15. dxc5 Na6 16. Qxb7 Nxc5 17. Qc7 Ne6 18. Qxd8 Raxd8 19. Be5 d4 20. Nb5 d3 21. exd3 Bxd3 22. Bf1 Be4 23. Bg2 Ng4 24. Bc3 Ng5 25. Nh4 Bxg2 26. Nxg2 Bc5 27. Rc2 Nf3+ 28. Ke2 Nfxh2 29. Ne3 Rfe8 30. Bd2 Re5 31. a4 Nxe3 32. Bxe3 Bxe3 33. Rxh2 Bb6+ 34. Kf1 Re4 35. Nc3 Rc4 36. Rh5 Bd4 37. Ra5 Rb8 38. Kg2 Rbb4 39. Ra6 Kh7 40. a5 Rb7 41. Rd6 Rbc7 42. Rd8 R7c5 43. a6 Rc6 44. Rd7 Rxa6 45. Rxf7 Ra2 46. Rf8 a5 47. Rf4 Rxc3 48. bxc3 Rxc2 49. Rxd4 Rxc3 50. Ra4 Rc5 51. Rd4 h5 52. Kf3 Kg6 53. Rd6+ Kf5 54. Ra6 Rc3+ 55. Ke2 Ra3 56. Ra7 g5 57. Rh7 Kg4 58. Rc7 h4 59. Rc4+ Kh3 60. gxh4 gxh4 61. Rc5 a4 62. Rc8 Ra1 63. Ra8 a3 64. Ra4 Ra2+ 65. Kf3 Kh2 66. Rxh4+ Kg1 67. Rh8 Rxf2+ 68. Kg4 a2 69. Ra8 Kg2 70. Kg5 Kf3 71. Ra3+ Kg2 72. Ra5 Rc2 73. Kf6 Kg3 74. Rg5+ Kf3 75. Rf5+ Kg3 76. Rg5+ Kf2 77. Rf5+ Kg2 78. Rg5+ Kf3 79. Rf5+ Ke3 80. Re5+ Kf2 81. Rf5+ Ke3 82. Re5+ Kf4 83. Rf5+ 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "4"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. cxd5 exd5 6. Nf3 h6 7. Bf4 O-O 8. Rc1 c5 9. dxc5 Bxc5 10. e3 Nc6 11. Be2 d4 12. exd4 Nxd4 13. Nxd4 Qxd4 14. Qxd4 Bxd4 15. O-O Bg4 16. Bxg4 Nxg4 17. Ne2 Bxb2 18. Rb1 Bf6 19. Rxb7 Rfc8 20. Bc7 Re8 21. Ng3 Re7 22. Nf5 Re2 23. h3 Ne5 24. Bxe5 Rxe5 25. Nd6 Be7 26. Nb5 Bc5 27. a4 a5 28. Rd7 Rae8 29. Rc7 Bb4 30. Nd4 Re1 31. g3 R1e4 32. Rd7 Bc5 33. Rd1 Re1+ 34. Rxe1 Rxe1+ 35. Kg2 Rd1 36. Rd8+ Kh7 37. Nc6 Rc1 38. Rd5 Rc2 39. Nd4 Bxd4 40. Rxd4 Ra2 41. h4 h5 42. Kf3 Kg6 43. Rc4 Kf6 44. Rc6+ Ke7 45. Rc4 Kf6 46. Rf4+ Ke6 47. Re4+ Kf6 48. Rc4 Ke6 49. Rc6+ Kd7 50. Rc4 Kd6 51. Rd4+ Ke6 52. Re4+ Kf5 53. Rf4+ Kg6 54. Rc4 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "5"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1-0"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. Bxc6 dxc6 6. O-O Bg4 7. h3 Bh5 8. g4 Bg6 9. Nxe5 Qe7 10. Nxg6 hxg6 11. Qf3 O-O-O 12. d3 Qe6 13. Nc3 Kb8 14. Bg5 Be7 15. Bf4 Bd6 16. Bxd6 cxd6 17. Rad1 Rde8 18. Rfe1 a5 19. d4 a4 20. Qg3 a3 21. bxa3 Nd7 22. d5 cxd5 23. exd5 Qxe1+ 24. Rxe1 Rxe1+ 25. Kg2 Re5 26. Nb5 Rxd5 27. Nxd6 Ne5 28. Nxf7 Re8 29. Qe3 Re7 30. Qe4 Ra5 31. Qb4 Nc6 32. Qd6+ Rc7 33. Qxg6 Ka7 34. Nd6 Nd4 35. Ne8 Rd7 36. Nxg7 Rxa3 37. Nf5 Nxc2 38. Nd6 Rd3 39. Nb5+ Kb8 40. Qe8+ Rd8 41. Qe5+ Ka8 42. Qc5 Ne3+ 43. Kh2 Nxg4+ 44. hxg4 Kb8 45. g5 Rh8+ 46. Kg2 Rhd8 47. g6 Rd2 48. g7 Rd1 49. Qc4 Rc1 50. g8=Q Rxc4 51. Qxd8+ Rc8 52. Qd6+ Ka8 53. Qa3+ Kb8 54. Qa7# 1-0
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "5"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. Bxc6 dxc6 6. O-O Bg4 7. h3 Bh5 8. g4 Bg6 9. Nxe5 Qe7 10. Nxg6 hxg6 11. Qf3 O-O-O 12. Nc3 Qe5 13. d4 Rxd4 14. Bf4 Qe6 15. e5 Nd5 16. Nxd5 Qxd5 17. Qg3 Rxf4 18. Qxf4 Rxh3 19. f3 Be7 20. Kg2 Rh8 21. c4 Qa5 22. a3 Rf8 23. Rad1 Qa4 24. e6 fxe6 25. Qe4 Kb8 26. Rd7 Bf6 27. Rf2 Qb3 28. Qd3 Qxd3 29. Rxd3 a5 30. a4 c5 31. Re2 Kc8 32. Rxe6 Bxb2 33. Rxg6 Re8 34. Rd5 Bd4 35. Kf1 Re3 36. Rf5 Ra3 37. Rf8+ Kd7 38. Rf7+ Kd8 39. Rg5 b6 40. Rd5+ Kc8 41. Rdd7 Rxf3+ 42. Ke2 Rxf7 43. Rxf7 Bf6 44. Kd3 Kb7 45. Ke4 Kc6 46. Kf5 Bd4 47. g5 Kd6 48. g6 Bc3 49. Rf8 Bd4 50. Rd8+ Ke7 51. Rc8 Kd7 52. Rf8 Kd6 53. Rd8+ Ke7 54. Rb8 Kd6 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "6"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. d4 e6 5. Bf4 Bb4+ 6. Nbd2 O-O 7. O-O Bd6 8. Bxd6 Qxd6 9. Rc1 Qb4 10. Nb3 Nbd7 11. c3 Qe7 12. e3 Rd8 13. c4 dxc4 14. Rxc4 e5 15. Qc2 Nd5 16. dxe5 Nxe5 17. Nxe5 Qxe5 18. e4 Nf6 19. Nc5 b5 20. Rc3 Qg5 21. Re3 Rd4 22. h4 Qg6 23. Rd3 Rxd3 24. Nxd3 Ng4 25. Rd1 h6 26. Nf4 Qf6 27. Nh5 Qe7 28. Qxc6 Rb8 29. Qc3 Qe5 30. Rd8+ Kh7 31. Qxe5 Nxe5 32. Bh3 Nf3+ 33. Kh1 Bxh3 34. Rxb8 Nd4 35. Nf4 Bg4 36. Ra8 Bf3+ 37. Kg1 Nc6 38. Rf8 Ne5 39. Ra8 Nc6 40. Rf8 Ne5 41. Re8 Nc6 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "6"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. Nf3 d5 2. g3 Nf6 3. Bg2 c6 4. d4 e6 5. Bf4 Bd6 6. Bxd6 Qxd6 7. Nc3 O-O 8. O-O b5 9. Rc1 Bb7 10. a3 Nbd7 11. Re1 Rad8 12. Qd3 Rfe8 13. Rcd1 e5 14. e4 dxe4 15. Nxe4 Nxe4 16. Qxe4 Nf6 17. Qf5 exd4 18. Rxe8+ Rxe8 19. Nxd4 Re5 20. Qf3 Nd5 21. Qd3 Qg6 22. f4 Qxd3 23. cxd3 Ne3 24. Re1 Re7 25. Bxc6 Ba6 26. Nxb5 h5 27. d4 Bxb5 28. Bxb5 g6 29. a4 a5 30. h3 h4 31. gxh4 Kf8 32. Kf2 Nc2 33. Rd1 Ne3 34. Rc1 Nd5 35. f5 Re4 36. fxg6 fxg6 37. Rc8+ Kg7 38. Ra8 Rxd4 39. Rxa5 Rd2+ 40. Kf3 Rxb2 41. Ra7+ Kf6 42. Bc4 Nb6 43. Bg8 Nc8 44. Rf7+ Ke5 45. Rc7 Rb8 46. a5 Kd6 47. Rh7 Ne7 48. Bf7 Ra8 49. Rh6 Rf8 50. Rh7 Ra8 51. Rg7 Rxa5 52. Bxg6 Nxg6 53. Rxg6+ Ke7 54. Rb6 Kf7 55. Rc6 Ra3+ 56. Kg4 Ra4+ 57. Kg3 Ra3+ 58. Kg4 Ra4+ 59. Kg5 Ra5+ 60. Kf4 Ke7 61. Kg4 Ra4+ 62. Kg5 Kd7 63. Rf6 Ra5+ 64. Rf5 Ra3 65. h5 Rxh3 66. h6 Ke6 67. Rc5 Kf7 68. Rc7+ Kg8 69. Rc8+ Kh7 70. Rc7+ Kg8 71. Kg6 Rg3+ 72. Kf6 Rh3 73. Kg5 Rg3+ 74. Kh5 Rg2 75. Rd7 Kh8 76. Rd8+ Kh7 77. Rd7+ Kh8 78. Re7 Rg3 79. Ra7 Rg8 80. Rc7 Rg2 81. Re7 Kg8 82. Rc7 Rh2+ 83. Kg6 Rg2+ 84. Kf6 Rh2 85. Kg6 Rg2+ 86. Kf5 Rh2 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "7"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "0-1"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 f5 2. g3 Nf6 3. Bg2 e6 4. Nf3 Bd6 5. O-O O-O 6. Nc3 Nc6 7. Be3 Be7 8. Bf4 Nh5 9. Be3 Nf6 10. Bf4 d6 11. Rc1 Bd7 12. d5 exd5 13. Nxd5 Nxd5 14. Qxd5+ Rf7 15. c3 Rc8 16. e4 a6 17. Rcd1 h6 18. e5 dxe5 19. Nxe5 Nxe5 20. Bxe5 Ba4 21. b3 Bc6 22. Qe6 Qe8 23. Bxc6 bxc6 24. Rfe1 Bd6 25. Bxd6 Qxe6 26. Rxe6 Rd7 27. Rd4 Kf7 28. Re5 cxd6 29. Rxf5+ Kg6 30. Ra5 Ra8 31. Rb4 c5 32. Rb6 Kf5 33. b4 Ke4 34. b5 Kd3 35. bxa6 h5 36. Ra3 c4 37. Kg2 d5 38. Rg6 Kc2 39. Rb6 Kd2 40. Rc6 Kc1 41. Rb6 Kd2 42. Rb2+ Kd3 43. Rb1 Rd6 44. a7 Rd7 45. Rb5 Rdxa7 46. Rxd5+ Kc2 47. Rxa7 Rxa7 48. Rxh5 Kxc3 49. Rb5 Kc2 50. a4 c3 51. Rb8 Rxa4 52. Rb7 Kd3 53. Rxg7 c2 54. Rd7+ Rd4 55. Rc7 Rc4 56. Rd7+ Kc3 57. h4 c1=Q 58. Re7 Qd1 59. Re5 Kd4 60. Re8 Qg4 61. Rd8+ Ke5 62. Re8+ Kf6 63. Kg1 Rc1+ 64. Kh2 Qd1 65. g4 Qxg4 66. Rf8+ Ke7 67. Rg8 Qxg8 68. h5 Rg1 69. h6 Qg2# 0-1
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "7"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1-0"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 f5 2. g3 Nf6 3. Bg2 e6 4. Nf3 Bb4+ 5. Nc3 d5 6. O-O O-O 7. a3 Bxc3 8. bxc3 Nc6 9. Bb2 Bd7 10. e3 Qe7 11. Qe2 e5 12. c4 e4 13. Ne5 Rad8 14. cxd5 Nxd5 15. c4 Nf6 16. Nxd7 Nxd7 17. c5 a6 18. Rab1 Nf6 19. Bc3 Rb8 20. Rfe1 Nd5 21. Bd2 Qf7 22. a4 a5 23. Rbd1 Ndb4 24. Rf1 Nd3 25. Bc3 Ncb4 26. Rb1 Rbd8 27. Rfd1 Qc4 28. Be1 Qa6 29. Bc3 Nxc5 30. Qxa6 Ncxa6 31. Bf1 h5 32. Bxa6 bxa6 33. Bxb4 axb4 34. Rxb4 Rf7 35. Rc1 Rd5 36. Rb8+ Kh7 37. Rb7 Ra5 38. Kg2 Rxa4 39. d5 Rd7 40. Rcxc7 Rxd5 41. Rxg7+ Kh6 42. Rgc7 Rd6 43. Rh7+ Kg6 44. Rbg7+ Kf6 45. Rf7+ Ke6 46. Rc7 Ra1 47. Rxh5 Rad1 48. Rc5 R1d5 49. Rxd5 Rxd5 50. Rh6+ Ke5 51. Rxa6 Rd7 52. h4 Rh7 53. f4+ exf3+ 54. Kxf3 Rd7 55. h5 Rd2 56. h6 Rh2 57. Rb6 Rh5 58. Kg2 Kd5 59. g4 Rxh6 60. Rxh6 fxg4 61. Kg3 Ke4 62. Re6+ Kd5 63. Re8 Kc6 64. Kxg4 Kd7 65. Ra8 Kc7 66. e4 Kd6 67. Kf5 Kc6 68. e5 Kb7 69. Rg8 Kc6 70. e6 Kc5 71. e7 Kc4 72. Rc8+ Kd3 73. e8=Q Kd2 74. Rd8+ Kc1 75. Qe2 Kb1 76. Rd1# 1-0
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "8"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7 6. Be2 cxd4 7. cxd4 Bb4+ 8. Nc3 Nge7 9. a3 Bxc3+ 10. bxc3 O-O 11. O-O Nf5 12. Bf4 Qc7 13. Rc1 Rad8 14. c4 a6 15. Re1 Qb6 16. Rb1 Qc7 17. Rc1 Qb6 18. Rb1 Qc7 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "8"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "0-1"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Bd7 6. Be2 cxd4 7. cxd4 Bb4+ 8. Nc3 Nge7 9. a3 Bxc3+ 10. bxc3 O-O 11. O-O Qc7 12. c4 Rae8 13. Rb1 dxc4 14. Bxc4 h6 15. Re1 a6 16. Bd3 Nd5 17. Bd2 b5 18. Qc2 Qb6 19. Qc5 Rd8 20. Be4 Qc7 21. Qd6 Qxd6 22. exd6 Bc8 23. Bxd5 exd5 24. Bf4 Na5 25. Nd2 Nb7 26. a4 Nxd6 27. Bxd6 Rxd6 28. axb5 Bf5 29. Rb3 axb5 30. Rxb5 Re6 31. Re3 Rd8 32. Nb3 Rxe3 33. fxe3 g5 34. Nc5 Kg7 35. Kf2 h5 36. Rb7 Ra8 37. Rc7 Ra2+ 38. Kf3 g4+ 39. Kg3 Kf6 40. h3 Re2 41. Rc6+ Ke7 42. Rh6 h4+ 43. Rxh4 gxh3 44. gxh3 Rxe3+ 45. Kg2 Re2+ 46. Kf3 Rh2 47. Kg3 Rh1 48. Rh8 Rd1 49. Kf4 Be6 50. Ke3 Re1+ 51. Kd2 Rh1 52. Nxe6 fxe6 53. h4 Rh2+ 54. Ke3 Rh3+ 55. Kf4 Rd3 56. h5 Rxd4+ 57. Kg5 Rd1 58. h6 Rg1+ 59. Kf4 Rh1 60. Kg3 Kf6 61. Kg2 Rh5 62. Kg3 Kg6 63. Re8 e5 64. Kg4 Rg5+ 65. Kh4 Kxh6 66. Re6+ Rg6 67. Rxe5 Rd6 68. Re3 Kg6 69. Kg4 Kf6 70. Rd3 Ke6 71. Kf4 Rd8 72. Rd1 Rc8 73. Kg5 Rc4 74. Re1+ Re4 75. Rd1 d4 76. Rd3 Kd5 77. Ra3 Re3 78. Ra5+ Ke4 79. Ra4 Rb3 80. Kg6 Ke3 81. Ra8 d3 82. Re8+ Kf2 83. Rd8 Ke2 84. Re8+ Kd1 85. Kf6 d2 86. Rc8 Ke2 87. Rc2 Rd3 88. Rxd2+ Rxd2 89. Ke6 Ke3 90. Kf7 Kf4 91. Kf6 Rd6+ 92. Ke7 Rc6 93. Kf7 Ke5 94. Kg7 Rc7+ 95. Kg6 Ra7 96. Kg5 Rg7+ 97. Kh4 Kf5 98. Kh3 Rg6 99. Kh2 Kf4 100. Kh1 Rg3 101. Kh2 Kf3 102. Kh1 Rh3+ 103. Kg1 Rh7 104. Kf1 Rh1# 0-1
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "9"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1-0"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Nf3 Nxc3 6. dxc3 Qxd1+ 7. Kxd1 Nc6 8. Be3 Bd6 9. Bg2 O-O 10. Kc1 h6 11. Nd2 Be7 12. Re1 Rd8 13. Nb3 a5 14. a4 Bf5 15. Nc5 Bxc5 16. Bxc5 e4 17. h3 Rac8 18. Be3 Ne5 19. b3 c5 20. c4 b6 21. Kb2 Nc6 22. g4 Bg6 23. Rad1 Nd4 24. h4 Bh7 25. Bf4 Re8 26. h5 Nc2 27. Rf1 Nd4 28. e3 Nf3 29. Rd6 Rb8 30. Rfd1 Nh4 31. Rd7 Rbc8 32. Bh3 Nf3 33. R1d6 Ne1 34. Bg3 Rb8 35. Rd5 Rbc8 36. R5d6 Rb8 37. Rc6 Nd3+ 38. Kc3 Nb4 39. Rcc7 Rf8 40. Rxf7 Rxf7 41. Rxf7 Kxf7 42. Bxb8 Nd3 43. Bg3 Ke6 44. g5+ Bf5 45. gxh6 gxh6 46. Bxf5+ Kxf5 47. Bc7 Kg4 48. Bxb6 Kf3 49. Kd2 Kxf2 50. Bxa5 Ne1 51. Bb6 Nf3+ 52. Kc3 Kxe3 53. Bxc5+ Kf4 54. a5 Ne5 55. Bd6 e3 56. a6 e2 57. Bxe5+ Kf3 58. Kd2 Kf2 59. Bg3+ Kxg3 60. Kxe2 Kg4 61. c5 Kf5 62. a7 Kg5 63. c6 Kxh5 64. c7 Kg5 65. a8=Q Kf6 66. c8=Q h5 67. Qf8+ Kg5 68. Qg2+ Kh4 69. Qf6# 1-0
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "9"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1-0"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. c4 e5 2. Nc3 Nf6 3. g3 d5 4. cxd5 Nxd5 5. Nf3 Nxc3 6. bxc3 Nc6 7. e4 Bd6 8. Bg2 O-O 9. O-O Re8 10. Bb2 Be6 11. d4 exd4 12. cxd4 Bc4 13. Re1 Nb4 14. Re3 Bxa2 15. Ra3 Bc4 16. e5 Be7 17. Rxa7 Rxa7 18. Rxa7 Qb8 19. Ra3 b5 20. Re3 c5 21. h3 Qc7 22. dxc5 Bxc5 23. Nd4 Qd7 24. Qd2 Rd8 25. Re1 Nd3 26. Bc6 Qc7 27. Re4 Bxd4 28. Bxd4 Qxc6 29. Qg5 Qd5 30. Qe7 Qa8 31. Qh4 Rd7 32. Qg4 Rxd4 33. Rxd4 Qa1+ 34. Kh2 g6 35. Qd7 Kg7 36. Qd6 Be6 37. Rxd3 Qf1 38. Rd2 Qxh3+ 39. Kg1 Qf5 40. Qd4 Qg5 41. Rc2 Bc4 42. e6+ Qf6 43. Qxf6+ Kxf6 44. exf7 Kxf7 45. Rd2 Ke6 46. Rd8 Ke5 47. Rb8 h5 48. f4+ Kf5 49. Rb6 Bd3 50. Rd6 Be4 51. Rb6 Bd3 52. Kg2 h4 53. Kf3 hxg3 54. Kxg3 Bc4 55. Kf3 Bd3 56. Ke3 Bc4 57. Rc6 Bf1 58. Rc8 Bc4 59. Rc5+ Ke6 60. Ke4 Kd7 61. Ke5 Be2 62. Kf6 Kd6 63. Rc8 Bh5 64. Rd8+ Kc7 65. Rh8 b4 66. f5 b3 67. fxg6 b2 68. g7 b1=Q 69. g8=Q Qf1+ 70. Kg5 Bf3 71. Qb8+ Kc6 72. Rh6+ Kc5 73. Qd6+ Kc4 74. Qa6+ Kc3 75. Qxf1 Bd5 76. Qc1+ Kd4 77. Rh4+ Be4 78. Qd2+ Ke5 79. Qf4+ Ke6 80. Qxe4+ Kd6 81. Qd4+ Kc6 82. Rh6+ Kb7 83. Qd7+ Kb8 84. Rh8# 1-0
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "10"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1-0"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. a3 Bxc3+ 6. bxc3 Ne4 7. Bb2 d5 8. Nf3 c5 9. Bd3 cxd4 10. exd4 Qb6 11. Qc2 Bd7 12. O-O-O Qa5 13. Bxe4 dxe4 14. Qxe4 Nc6 15. d5 exd5 16. cxd5 Rae8 17. Qf4 Nd8 18. Rhf1 Re2 19. Rd2 Rxd2 20. Qxd2 Qa6 21. Re1 Qd6 22. Qd4 Bf5 23. Nh4 Qh6+ 24. Re3 Bd7 25. Kc2 Qd6 26. c4 f6 27. Nf3 b6 28. Qe4 b5 29. Qe7 Nf7 30. Qxd6 Bf5+ 31. Kc3 Nxd6 32. c5 Ne4+ 33. Kd4 Nxf2 34. c6 Rc8 35. Re7 Nd3 36. Nh4 Bg6 37. Nxg6 Nxb2 38. Nf4 Nc4 39. Ne6 g5 40. Rxa7 h5 41. Rg7+ Kh8 42. c7 h4 43. Rd7 Rxc7 44. Rxc7 Nd6 45. Kc5 Ne4+ 46. Kxb5 g4 47. Kc6 h3 48. gxh3 gxh3 49. d6 Nxd6 50. Kxd6 f5 51. Nf4 Kg8 52. Ke6 Kf8 53. Ng6+ Kg8 54. Kf6 f4 55. Rg7# 1-0
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "10"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "0-1"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 O-O 5. a3 Bxc3+ 6. bxc3 Nc6 7. Nf3 d5 8. Bd3 dxc4 9. Bxc4 e5 10. O-O e4 11. Nd2 Bg4 12. Qc2 Na5 13. Bb2 Nxc4 14. Nxc4 Qe7 15. Ne5 Be6 16. a4 c5 17. c4 cxd4 18. exd4 Qc7 19. Rad1 Rad8 20. a5 Ng4 21. Nxg4 Bxg4 22. Rde1 Bf5 23. a6 b5 24. c5 Qc6 25. Qc3 Qxa6 26. c6 Rd5 27. c7 Qb6 28. Rd1 b4 29. Qc4 Qd6 30. Qb3 Be6 31. Qc2 b3 32. Qc3 a5 33. Rfe1 Rc8 34. Rc1 a4 35. Qc6 Qe7 36. Qxa4 e3 37. fxe3 Rd7 38. Ba3 Qh4 39. g3 Qg4 40. Qa5 Qf3 41. Qe5 Bh3 42. Re2 Qxe2 43. Qe4 Rdxc7 44. Bc5 Re7 45. Kh1 Rxe4 46. Rg1 Qf3+ 47. Rg2 Qxg2# 0-1
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "11"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "0-1"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 c5 2. Nc3 Nc6 3. g3 g6 4. Nf3 Bg7 5. Bg2 Nf6 6. O-O O-O 7. d3 d6 8. Be3 e5 9. Nd5 Nxd5 10. exd5 Nb4 11. Nh4 f5 12. a3 f4 13. Bd2 Na6 14. Rc1 Bd7 15. c4 g5 16. Nf3 g4 17. Nh4 f3 18. Bh1 Bf6 19. Nxf3 gxf3 20. Bxf3 Qe7 21. Be4 Qf7 22. Qc2 Rad8 23. Ba5 b6 24. Bc3 Nc7 25. Qe2 Rfe8 26. b4 Ba4 27. Rb1 cxb4 28. axb4 b5 29. Qe3 Re7 30. Qh6 Qf8 31. Qxf8+ Kxf8 32. f4 Kg8 33. fxe5 Bxe5 34. Bxe5 Rxe5 35. Bxh7+ Kxh7 36. Rf7+ Kg6 37. Rxc7 Bc2 38. Ra1 Bxd3 39. c5 dxc5 40. bxc5 Rdxd5 41. c6 Rc5 42. Rd1 Bf5 43. Rd8 Rc1+ 44. Kf2 b4 45. Rg8+ Kf6 46. g4 Be4 47. Rf8+ Kg5 48. Rg7+ Kh6 49. Rb7 Bxc6 50. Rh8+ Kg5 51. Rg8+ Kf6 52. Rf8+ Ke6 53. Rxb4 Rc2+ 54. Kg3 Rg2+ 55. Kh3 Ree2 56. Rc8 Kd5 57. Kh4 a5 58. Rf4 Rxh2+ 59. Kg5 Bd7 60. Rd8 Kc6 61. Rd4 Be6 62. Kg6 Rhf2 63. g5 Kc7 64. Ra8 Kb6 65. Rd6+ Kb5 66. Rda6 Bf5+ 67. Kh6 Rh2+ 68. Kg7 Ra2 69. Rh6 Rhf2 70. Rf6 Rad2 71. g6 a4 72. Raf8 Rd5 73. Rb8+ Kc5 74. Ra8 Kb4 75. Kf7 Bxg6+ 76. Kxg6 Rxf6+ 77. Kxf6 a3 78. Kf7 Ra5 79. Rb8+ Ka4 80. Rb1 a2 81. Rh1 Kb3 82. Rh3+ Kc4 83. Rh4+ Kd3 84. Rh1 a1=Q 85. Rxa1 Rxa1 86. Kg6 Ke4 87. Kf7 Ra7+ 88. Kf6 Ra6+ 89. Kf7 Ke5 90. Ke7 Ra7+ 91. Kd8 Rh7 92. Ke8 Ke6 93. Kd8 Rd7+ 94. Kc8 Ke7 95. Kb8 Kd8 96. Ka8 Kc7 97. Ka7 Rd6 98. Ka8 Ra6# 0-1
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "11"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 c5 2. Nc3 Nc6 3. g3 g6 4. Bg2 Nf6 5. Nf3 Bg7 6. O-O e5 7. d3 O-O 8. Bg5 h6 9. Bxf6 Bxf6 10. h4 h5 11. Nd5 Bg7 12. c4 Ne7 13. Qe2 d6 14. Ne3 Bd7 15. Rad1 Qc7 16. Rfe1 Rad8 17. Ng5 Bc6 18. b3 Rfe8 19. Nd5 Nxd5 20. cxd5 Bd7 21. Bh3 Bxh3 22. Nxh3 b5 23. Qf3 b4 24. Ng5 a5 25. Rc1 Qe7 26. Rcd1 Bh6 27. Nh3 Rf8 28. Kg2 Rfe8 29. Ng1 Bg7 30. Nh3 a4 31. bxa4 Ra8 32. Ng5 Rxa4 33. Qe2 Rea8 34. Rd2 Bh6 35. f4 exf4 36. gxf4 Qa7 37. f5 Rxa2 38. fxg6 fxg6 39. Rb1 Ra1 40. Rdd1 Qa2 41. Qxa2 R8xa2+ 42. Kg1 Rxb1 43. Rxb1 Rd2 44. Rb3 Bxg5 45. hxg5 h4 46. e5 dxe5 47. d6 Kf7 48. Rb1 h3 49. Kh1 Ke6 50. Rb3 Kxd6 51. d4 Rd1+ 52. Kh2 exd4 53. Rxh3 d3 54. Rh6 d2 55. Rxg6+ Ke5 56. Rg7 b3 57. Re7+ Kd6 58. Rb7 Rh1+ 59. Kxh1 d1=Q+ 60. Kh2 Qh5+ 61. Kg3 Qxg5+ 62. Kf2 Qf4+ 63. Kg1 Qg3+ 64. Kh1 Qf3+ 65. Kh2 Qxb7 66. Kg3 b2 67. Kf2 Qf7+ 68. Kg3 Qb7 69. Kf2 Qf7+ 70. Kg3 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "12"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 d5 2. Nf3 Nf6 3. Bf4 c5 4. e3 cxd4 5. Bb5+ Nbd7 6. Qxd4 a6 7. Qa4 g6 8. Nc3 Bg7 9. O-O-O e6 10. Bd6 Qb6 11. Bb4 Qa7 12. Bd3 e5 13. Be2 Ng4 14. Rxd5 b5 15. Qb3 Nxf2 16. Re1 Qxe3+ 17. Kb1 Qf4 18. Rxd7 Bxd7 19. Nd5 Be6 20. Nxf4 Bxb3 21. axb3 exf4 22. Bxb5+ Kd8 23. Bc4 Re8 24. Rf1 Ng4 25. Ng5 a5 26. Nxf7+ Kc7 27. Bd6+ Kb6 28. Bxf4 Ne3 29. Bxe3+ Rxe3 30. Ng5 Rf8 31. Rxf8 Bxf8 32. Nxh7 Bd6 33. h3 Be7 34. Bd5 Kc5 35. Bf3 Re1+ 36. Ka2 Kd4 37. c4 Ke3 38. Bd5 Kf2 39. Bc6 Kg3 40. Bf3 Re3 41. Bc6 Re1 42. Bf3 Re3 43. Bc6 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "12"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "0-1"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 d5 2. Nf3 Nf6 3. Bf4 c5 4. e3 cxd4 5. Bb5+ Nbd7 6. Qxd4 a6 7. Qa4 e6 8. O-O Bc5 9. Nc3 O-O 10. Bd3 b5 11. Qb3 Bb6 12. Qa3 Bb7 13. Bd6 Re8 14. Rad1 Rc8 15. Bg3 e5 16. Bf5 e4 17. Nd4 g6 18. Bh3 Rc4 19. Qd6 Bc7 20. Qa3 Ne5 21. Qb3 Nh5 22. a3 Nxg3 23. hxg3 Qg5 24. Nde2 Rd8 25. a4 b4 26. Na2 Nc6 27. f4 exf3 28. Rxf3 Bb6 29. Rf4 Re8 30. Rxd5 Qxd5 31. Qxc4 Qxc4 32. Rxc4 Rxe3 33. Kf1 a5 34. Nac1 Ne5 35. Rf4 Kg7 36. c3 bxc3 37. Nxc3 Rxg3 38. N3e2 Re3 39. b4 Ra3 40. bxa5 Bxa5 41. Rh4 Ra1 42. Rd4 Bc6 43. Rd6 Bc7 44. Rd2 Bxa4 45. Ra2 Rxa2 46. Nxa2 Ba5 47. Nac3 Bc6 48. g3 Nf3 49. Bg2 g5 50. Bxf3 Bxf3 51. Nd4 Bb7 52. Ncb5 g4 53. Nd6 Ba6+ 54. Kf2 Bb4 55. Ke3 Kg6 56. N6f5 Kg5 57. Ke4 Bb7+ 58. Kd3 Bd5 59. Ne3 Bf3 60. Ndf5 Ba3 61. Nc2 Bf8 62. Nce3 Bc5 63. Kc4 Ba3 64. Kd4 Bb2+ 65. Kc4 Be5 66. Kc5 Kg6 67. Kb6 Be4 68. Nxg4 Kxf5 69. Nxe5 Kxe5 70. Kc5 f5 71. Kc4 f4 72. gxf4+ Kxf4 73. Kc5 h5 74. Kd6 h4 75. Ke7 h3 76. Kf7 h2 77. Ke7 h1=Q 78. Kd6 Qd1+ 79. Kc5 Qd5+ 80. Kb4 Kf3 81. Kc3 Qc5+ 82. Kb3 Kf4 83. Kb2 Qb4+ 84. Kc1 Qc3+ 85. Kd1 Bf3# 0-1
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "13"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. Be2 Be7 6. d3 Nf6 7. O-O O-O 8. Nc3 Nc6 9. d4 Bf5 10. Bf4 Rc8 11. Rc1 Nh5 12. Be3 Nf6 13. d5 Ne5 14. Bxa7 b6 15. Nd4 Bd7 16. f4 Neg4 17. Qd2 Ra8 18. Ndb5 c6 19. dxc6 Bxc6 20. Qd4 Rxa7 21. Nxa7 Bb7 22. Nab5 Nh6 23. f5 d5 24. b4 Re8 25. Bd3 Nhg4 26. Na4 Ne4 27. h3 Ngf6 28. Nxb6 Bxb4 29. Qxb4 Qxb6+ 30. Qd4 Qd8 31. Rce1 Bc6 32. a4 Qa5 33. c4 Qxa4 34. Nc7 Rc8 35. Ra1 Qb4 36. Rab1 Qc5 37. Qxc5 Nxc5 38. cxd5 Bd7 39. Ba6 Rxc7 40. Rb8+ Ne8 41. d6 Ra7 42. Re1 Kf8 43. Bc4 Ra4 44. Bb5 Bxb5 45. Rxb5 Nd7 46. Rb7 Nef6 47. Re7 Ra1+ 48. Kh2 Rd1 49. Rbxd7 Nxd7 50. Rxd7 Ke8 51. f6 gxf6 52. Re7+ Kf8 53. Rd7 Ke8 54. Rc7 Rxd6 55. h4 Kf8 56. Kg3 Kg7 57. h5 Rd5 58. Kh4 Kh6 59. g4 Kg7 60. Rc4 h6 61. Rf4 Rb5 62. Kg3 Rb3+ 63. Kg2 Rb2+ 64. Kf3 Rb3+ 65. Kf2 Rb5 66. Ke3 Rb3+ 67. Kd4 Rb1 68. Kd5 Rg1 69. Ke4 Re1+ 70. Kd5 Rg1 71. Ke4 Re1+ 72. Kf3 Rf1+ 73. Ke4 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "13"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "0-1"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d3 Nf6 6. Be2 Be7 7. O-O O-O 8. Nc3 Nc6 9. d4 Bf5 10. Bf4 Rc8 11. Rc1 Nh5 12. Be3 Nf6 13. d5 Ne5 14. Bxa7 b6 15. Nd4 Bd7 16. Re1 Ra8 17. f4 Ng6 18. f5 Ne5 19. Ncb5 Nxd5 20. c4 Ne3 21. Qb3 Nxf5 22. Nxf5 Bxf5 23. Rcd1 Bf6 24. a4 Bd7 25. Qa3 Nc6 26. Bf3 Nxa7 27. Bxa8 Nxb5 28. axb5 Qxa8 29. Qxa8 Rxa8 30. b3 Be6 31. Rf1 Ra2 32. Rfe1 Rc2 33. Re3 Bc3 34. h3 h6 35. Rf3 Be5 36. Rfd3 Bf4 37. Ra1 g6 38. Ra8+ Kg7 39. Rd1 Bf5 40. Re8 Be5 41. Re1 Bd4+ 42. Kh2 Be5+ 43. Kg1 Bd4+ 44. Kh1 Bf6 45. R8e2 Rc3 46. Re3 Rc2 47. R1e2 Rxe2 48. Rxe2 Bd3 49. Rd2 Be4 50. Kh2 h5 51. Kg3 Be5+ 52. Kf2 Bc3 53. Re2 Bd4+ 54. Kg3 d5 55. h4 Bd3 56. Re8 dxc4 57. bxc4 Kf6 58. Re1 Bxc4 59. Rb1 Be5+ 60. Kf2 Bd6 61. Ke3 Bd5 62. Kf2 Kf5 63. Rd1 Be4 64. Kf1 Kg4 65. Rd4 f5 66. Rc4 Kxh4 67. Kg1 Bc5+ 68. Kh2 Kg4 69. Kh1 h4 70. Rc3 Bd6 71. Re3 g5 72. Rc3 f4 73. Rc4 Bd3 74. Rc3 Bxb5 75. Kg1 Be5 76. Rb3 Bc6 77. Kf2 Bd4+ 78. Kf1 Bc5 79. Rb2 f3 80. gxf3+ Bxf3 81. Ke1 h3 82. Rc2 Kg3 83. Rb2 g4 84. Kd2 h2 85. Rb1 Bg1 86. Rc1 c6 87. Re1 h1=Q 88. Kd3 Be4+ 89. Kc4 b5+ 90. Kb4 Bc5+ 91. Kxc5 Qxe1 92. Kd6 b4 93. Ke5 b3 94. Ke6 b2 95. Ke7 b1=Q 96. Ke6 Qb3+ 97. Kd7 Qb7+ 98. Kd8 Qa5+ 99. Ke8 Qaa8# 0-1
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "14"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "0-1"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O exd4 8. Nxd4 Bd7 9. Bg5 Nc6 10. Nxc6 Bxc6 11. Bf3 h6 12. Bh4 Rc8 13. Nd5 g5 14. Bg3 Nd7 15. Qc2 Ne5 16. Be2 Bd7 17. Rad1 Nc6 18. Qd2 Nd4 19. Bd3 c6 20. Ne3 Be5 21. f4 gxf4 22. Bxf4 Bxf4 23. Rxf4 h5 24. Qf2 Qg5 25. Nf5 Bxf5 26. exf5 c5 27. f6 Rfe8 28. h4 Qh6 29. Re4 Kf8 30. Rf1 Re5 31. Ree1 Rce8 32. Rd1 Qe3 33. Qxe3 Rxe3 34. a4 b6 35. Kf2 R3e6 36. Kg3 Re3+ 37. Kf2 Kg8 38. Rde1 R3e5 39. Rd1 Nf5 40. Bxf5 Rxf5+ 41. Kg1 Rxf1+ 42. Rxf1 Kh7 43. a5 bxa5 44. Ra1 Re4 45. Rxa5 Rxc4 46. Rxa7 Kg6 47. Rd7 Rd4 48. Kf2 Kxf6 49. Kg3 Ke6 50. Rb7 d5 51. Rb6+ Kf5 52. Kh3 Rb4 53. Rh6 c4 54. Rxh5+ Ke6 55. Rh6+ f6 56. Rh8 Rb3+ 57. g3 Rxb2 58. h5 c3 59. h6 Rb1 60. h7 c2 61. Rc8 c1=Q 62. Rxc1 Rxc1 63. Kg2 Rc2+ 64. Kh3 Rc8 65. Kg4 Rh8 66. Kf3 Rxh7 67. g4 Rh3+ 68. Ke2 d4 69. Kd2 Ke5 70. Kc2 d3+ 71. Kc3 Ke4 72. Kd2 Rh2+ 73. Kc3 Rc2+ 74. Kb3 Kf3 75. g5 fxg5 76. Kb4 d2 77. Kb5 d1=Q 78. Ka5 Qa1+ 79. Kb4 Qb1+ 80. Ka4 Ra2# 0-1
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "14"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. O-O exd4 8. Nxd4 Bd7 9. Bg5 Nc6 10. Nxc6 Bxc6 11. Bf3 h6 12. Bh4 Re8 13. Re1 a5 14. Nd5 a4 15. a3 g5 16. Bg3 g4 17. Bxg4 Nxe4 18. Qc2 Nxg3 19. hxg3 Qg5 20. Bf3 Rac8 21. Be4 Bd4 22. Rad1 Bxd5 23. cxd5 Qf6 24. Rd2 Bxb2 25. Qxb2 Qxb2 26. Rxb2 f5 27. Rxb7 Rxe4 28. Rxe4 fxe4 29. Ra7 Re8 30. Rxa4 e3 31. fxe3 Rxe3 32. Ra8+ Kg7 33. a4 Rxg3 34. a5 Ra3 35. a6 Kf6 36. a7 Ra1+ 37. Kf2 Ke5 38. Re8+ Kxd5 39. a8=Q+ Rxa8 40. Rxa8 c5 41. Ke3 Kc4 42. Rh8 h5 43. Rxh5 Kc3 44. Ke4 Kc4 45. g4 Kb3 46. Rxc5 dxc5 47. g5 c4 48. g6 c3 49. g7 c2 50. g8=Q+ Kb2 51. Qg7+ Kb1 52. Qb7+ Ka2 53. Qa7+ Kb2 54. Qb6+ Ka3 55. Qa5+ Kb2 56. Qb4+ Ka2 57. Qc3 Kb1 58. Qb4+ Ka2 59. Qc3 Kb1 60. Qb3+ Ka1 61. Qc4 Kb2 62. Qb5+ Ka2 63. Qa6+ Kb2 64. Qb6+ Ka3 65. Qa6+ Kb2 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "15"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "1-0"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Nf3 Nc6 5. Bb5 Bd7 6. O-O O-O-O 7. d4 e6 8. Bxc6 Bxc6 9. Ne5 Be8 10. Ne4 Kb8 11. Be3 Qd5 12. Nc3 Qd6 13. Ne4 Qe7 14. Qf3 f6 15. Nc4 Bb5 16. Qe2 Bc6 17. Ng3 Qd7 18. Rad1 Ne7 19. c3 Qd5 20. f3 Nf5 21. Nxf5 Qxf5 22. Bf2 Be7 23. Ne3 Qg6 24. d5 exd5 25. Nxd5 Bxd5 26. Qxe7 Rhe8 27. Qb4 Bxf3 28. Bxa7+ Kxa7 29. Qa4+ Kb8 30. Rxf3 Rxd1+ 31. Qxd1 Qg4 32. Qd3 Qh5 33. Qf5 Qh6 34. Qf4 Qg6 35. Qg3 Qh6 36. Qf4 Qg6 37. Qg3 Qf7 38. a4 Re2 39. b4 h6 40. a5 Qe7 41. h3 Rd2 42. Rf5 Qe6 43. Rc5 Rd1+ 44. Kh2 Qe7 45. Rb5 Qd7 46. Rc5 Rd2 47. Qf4 Rb2 48. Qg3 Re2 49. Qg6 Qd6+ 50. Qg3 Qe7 51. Rd5 Re3 52. Rd8+ Qxd8 53. Qxe3 Qd5 54. Qe7 Qe5+ 55. Qxe5 fxe5 56. b5 Ka7 57. Kg3 c6 58. c4 cxb5 59. cxb5 g5 60. Kf3 h5 61. g4 hxg4+ 62. hxg4 Kb8 63. Ke4 Kc7 64. Kxe5 Kd7 65. Kd5 Kd8 66. Ke5 Kc8 67. Kf5 Kd7 68. Kxg5 Kd6 69. Kf6 Kc5 70. a6 bxa6 71. bxa6 Kb6 72. g5 Kxa6 73. g6 Ka7 74. g7 Kb6 75. g8=Q Kc5 76. Qg4 Kd5 77. Qb4 Kc6 78. Qc4+ Kb6 79. Qd5 Kc7 80. Qb5 Kd6 81. Qe5+ Kc6 82. Qa5 Kb7 83. Qb5+ Ka7 84. Ke6 Ka8 85. Qd7 Kb8 86. Kd5 Ka8 87. Kc6 Kb8 88. Qb7# 1-0
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "15"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. Nf3 Nf6 5. Bc4 Qh5 6. O-O Bg4 7. Be2 Nc6 8. h3 Bd7 9. d4 Qf5 10. Bd3 Qh5 11. Be2 Qf5 12. Bd3 Qh5 1/2-1/2
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "16"]
+[White "Hybrid"]
+[Black "Classic"]
+[Result "0-1"]
+[Termination "CHECKMATE"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. c4 Nf6 2. Nc3 e6 3. Nf3 d5 4. cxd5 exd5 5. e3 Nc6 6. Bb5 Bd6 7. Nd4 Bd7 8. Nxc6 bxc6 9. Be2 O-O 10. O-O c5 11. d4 cxd4 12. exd4 c6 13. Bf3 Qc7 14. h3 Rab8 15. Qc2 Qb6 16. Rd1 Be6 17. Na4 Qc7 18. Nc5 Bxc5 19. dxc5 Nd7 20. Be3 Ne5 21. Be2 Rbd8 22. Rac1 h6 23. Bd4 Ng6 24. Qc3 Nf4 25. Bf3 f6 26. Qc2 Rfe8 27. Re1 a5 28. Rcd1 Re7 29. Be3 f5 30. Qd2 Ng6 31. Bd4 f4 32. Bh5 Bf7 33. Qc3 Nh4 34. Be5 Qa7 35. Bg4 f3 36. Bxf3 Rde8 37. Bg4 h5 38. Bf3 Qd7 39. Re3 Nxf3+ 40. gxf3 Qxh3 41. Rf1 h4 42. f4 Qf5 43. Qxa5 d4 44. Ree1 Bc4 45. Qa4 Qg6+ 46. Kh2 Bxf1 47. Rxf1 d3 48. Rg1 Qe6 49. Qd4 Rd7 50. Rxg7+ Rxg7 51. Bxg7 Qe4 52. Qf6 Qf3 53. Qxh4 Kxg7 54. Qg5+ Kf7 55. Qf5+ Ke7 56. Qe5+ Kd7 57. Qf5+ Re6 58. Qh7+ Re7 59. Qh6 Qxf2+ 60. Kh3 Re3+ 61. Kg4 Rg3+ 62. Kf5 Qxc5+ 63. Kf6 Qd6+ 64. Kf5 Qd5+ 65. Kf6 Qe6# 0-1
+
+[Event "Rohu G6 pilot"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "16"]
+[White "Classic"]
+[Black "Hybrid"]
+[Result "1/2-1/2"]
+[Termination "THREEFOLD_REPETITION"]
+[TimeControl "1.0+0.015"]
+[Budget "clock"]
+
+1. c4 Nf6 2. Nc3 e6 3. Nf3 d5 4. cxd5 exd5 5. e3 Be7 6. d4 O-O 7. Bd3 Nc6 8. a3 Be6 9. O-O Rc8 10. Bd2 a6 11. Qe2 Na5 12. Ng5 Bd7 13. Bc2 c6 14. b3 Bg4 15. Nf3 Ne4 16. Nxe4 dxe4 17. Bxa5 Qd5 18. Bxe4 Qxe4 19. Bb6 Rfe8 20. b4 Bd8 21. Bxd8 Rcxd8 22. Rad1 Rd5 23. h3 Bh5 24. Kh2 Rf5 25. Kg3 Re6 26. Rg1 Rg6+ 27. Kh2 Bxf3 28. gxf3 Rxf3 29. Rxg6 hxg6 30. Rh1 Rxh3+ 31. Kxh3 Qxh1+ 32. Kg3 Qg1+ 33. Kf4 Qh2+ 34. Ke4 Qh1+ 35. Ke5 Qd5+ 36. Kf4 Qg2 37. e4 Qh2+ 38. Ke3 Qh6+ 39. f4 Qh1 40. Kd2 Qh3 41. Qe3 Qh2+ 42. Ke1 Qg2 43. e5 Kf8 44. e6 Qh1+ 45. Kd2 Qg2+ 46. Kc3 Ke7 47. exf7+ Kxf7 48. Qe5 Qf3+ 49. Kb2 b5 50. Ka2 Kg8 51. Qe6+ Kh7 52. Qe5 Qf2+ 53. Kb3 Qg3+ 54. Kb2 Qf2+ 55. Kb1 Qf3 56. Ka2 Qg2+ 57. Kb1 Qf1+ 58. Kb2 Qd3 59. Qd6 Qe2+ 60. Kb3 Qd3+ 61. Kb2 Qd2+ 62. Kb3 Qc1 63. Qe6 Qxf4 64. Qxc6 Qxd4 65. Qxa6 Qe3+ 66. Kb2 Qf2+ 67. Kb3 Qf3+ 68. Kc2 Qe2+ 69. Kb3 Qe3+ 70. Kc2 Qe2+ 71. Kb1 Qe1+ 72. Kc2 1/2-1/2
+

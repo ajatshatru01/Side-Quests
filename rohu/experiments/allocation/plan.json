@@ -1,0 +1,25 @@
+{
+  "pairs": 520,
+  "arms": [
+    "constant",
+    "shuffle",
+    "order"
+  ],
+  "base": 350,
+  "increment": 4,
+  "nodes": 12000,
+  "seed": 74621,
+  "max_relative_time_gap": 0.01,
+  "primary": "constant and shuffle, two-sided Holm 5%",
+  "hashes": {
+    "joint.f32": "1afbbedbb99b5f8b2af55176d4ea504a93b8acaa3f9ef6dd23491651a5d66cca",
+    "rohu6.dll": "666265c38b8ba4a0beada5d0afa070230c5c5e3a2df8794f76f7b8cbd59e2434",
+    "tuned.json": "01d127ec43aeb6a68594c679be951faae5c1cd34727ddacac84e99007b697326",
+    "openings.json": "87846f89e7def3755955780e90b923361a6eeb7aed6329d2c10a89eb942575ed",
+    "controls.json": "01c22b556a69f7bd532395d5172ca3c1321ad426c07ee7712e114ec45eb40303",
+    "fit.json": "5074815675b1ca6407f77e3688c59ab3f3b8614f8ff534370964f7dbcce0dbc7",
+    "allocation_run.py": "0a817812dd2d3db713c267436bf296e0b5b98c5a0fa5b1c361ca85076318fe64",
+    "allocation.py": "9217bb4cdc0d0d93e3f279722c6745566cb38489c335997cda01303f2ed05a8d",
+    "allocation_fit.py": "89477d6f1aff04b227001a6a3aae7ea7d1d44de350375073e61f9830d584838e"
+  }
+}

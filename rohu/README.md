@@ -4,12 +4,17 @@ Rohu is a **research project exploring graph-based chess intelligence and uncert
 
 Two questions drive the experiments. Can a graph of attacks, defenses, pins and x-rays help a chess engine recognize promising moves? When several moves look plausible, can entropy and disagreement between models predict where extra search will help?
 
-**G4 and G5** test these ideas against **Rohu 0.8**, the classical baseline and strongest player in the matches so far. The graph improved move prediction in the initial study. The playing-strength benefit of entropy remains an open question. All three engines are playable, and the match records let you check the results yourself.
+**[Rohu G7](experiments/g7/README.md)** learns how much doubling the search budget is likely to improve the move. The standalone executable embeds both models. For interactive play, G7 targets at most 500 ms of search per clocked move. Set `MaxMoveTime` to `100` for quicker replies or `0` to let the chess clock govern longer searches.
 
-[Experiments](#what-the-experiments-show) · [Worked position](engines/g5/HOW_IT_WORKS.md) · [Build](#build-and-play) · [Play against Rohu](#play-on-a-graphical-board) · [Development history](#development-history)
+**[Rohu G6 Joint Native](experiments/g6-joint/README.md)** combines a jointly retrained graph network and SPSA-tuned clock allocation with Rohu 0.8 tactical search. The standalone engine scored **52.40%** against the original 0.8 executable over 1,040 games at 1 second plus 15 ms per move. The graph-only ordering test at equal nodes was inconclusive. See the [full results and limitations](experiments/g6-joint/README.md) and [original G6 pilot](experiments/g6/README.md).
+
+[Experiments](#what-the-experiments-show) · [Entropy spending controls](experiments/allocation/README.md) · [Worked position](engines/g5/HOW_IT_WORKS.md) · [Build](#build-and-play) · [Play against Rohu](#play-on-a-graphical-board) · [Development history](#development-history)
 
 | Engine | How it chooses moves | Where to start |
 |---|---|---|
+| G6 Joint | End-to-end neural training and a tuned Hybrid preset | [Model](engines/g6/joint.py) · [Experiments](experiments/g6-joint/README.md) |
+| G7 | Graph policy, entropy and a learned estimate of the benefit of extra search | [Model](engines/g7/fit.py) · [Experiments](experiments/g7/README.md) |
+| [Rohu G6](engines/g6/) | Hybrid graph-guided alpha-beta and experimental shared-encoder MCTS | [Training](engines/g6/train.py) · [Search](engines/g6/search.cpp) |
 | [Rohu 0.8](engines/classic/) | C++ bitboards, hand-crafted evaluation, iterative deepening, alpha-beta with principal variation search, quiescence, reductions and a transposition table | [Search](engines/classic/src/search.cpp) · [Fragility](engines/classic/src/fragility.cpp) |
 | [Rohu G4](engines/g4/) | End-to-end graph attention predicts move priors and position values. Persistent Monte Carlo tree search (MCTS) explores promising moves. | [Training](engines/g4/train.py) · [Search](engines/g4/search.cpp) |
 | [Rohu G5](engines/g5/) | Adds incremental attack graphs, graph-based exchange evaluation, independent value models, learned risk and transposition reuse to G4 | [Graph](engines/g5/graph.hpp) · [Exchanges](engines/g5/see.hpp) · [Search](engines/g5/search.cpp) |
@@ -70,12 +75,13 @@ G5’s timed score against G4 has a 95% opening-pair bootstrap interval of **43.
 | [0.8 classical](experiments/classic/rating_08.md) · 2565 | 2466–2665 | 64 games at 10 s + 100 ms |
 | [G4](experiments/g4/results.md) · 1836 | 1767–1908 | 128 games at 4 s + 50 ms |
 | [G5](experiments/g5/results.md) · 1811 | 1739–1886 | 128 games at 4 s + 50 ms |
+| [G7](experiments/g7/stockfish19/README.md) · 2519 | 2481–2557 | 480 games at 10 s + 100 ms |
 
-These figures fit observed scores against strength-limited Stockfish 17.1. They depend on the opponent settings, hardware and clocks. The intervals cover sampling variation only. Use direct games for comparisons across different test conditions. These figures have no established conversion to human ratings.
+G7 used strength-limited Stockfish 19. Earlier calibrations used Stockfish 17.1. These estimates depend on the opponent settings, hardware and clocks. The intervals cover sampling variation only. Use direct games for comparisons across different test conditions. These figures have no established conversion to human ratings.
 
 ## Build and play
 
-The supplied build targets **Windows x64 with an x86-64-v3 CPU**. Tested with Python 3.13.4. From the Side-Quests repository root, run `Set-Location .\rohu` in PowerShell first. All commands below assume this working directory. The pinned Zig package supplies the C++ compiler. Both graph engines ship with trained weights.
+The supplied build targets **Windows x64 with an x86-64-v3 CPU**. Tested with Python 3.13.4. From the Side-Quests repository root, run `Set-Location .\rohu` in PowerShell first. All commands below assume this working directory. The pinned Zig package supplies the C++ compiler. All graph engines ship with trained weights.
 
 ```powershell
 python -m venv .venv
@@ -88,17 +94,21 @@ python -m venv .venv
 
 After the [Windows build](#build-and-play), install a UCI chess GUI such as [En Croissant](https://encroissant.org/docs/getting-started). The GUI draws the board and handles your moves. Rohu runs locally and plays the other side.
 
-1. Open **Engines** and add a local engine. Browse to one of the files below, starting from the `rohu` folder. Repeat to register all three.
-2. Start a game against the computer. Choose a human for White and **Rohu G5** for Black, or reverse the colors to have Rohu move first.
-3. Try **10 minutes plus 5 seconds per move**. Move a piece on the board and wait for Rohu’s reply. Switch to **0.8** for a tougher opponent.
+1. Open **Engines** and add a local engine. Browse to one of the files below, starting from the `rohu` folder. Repeat for any additional engines.
+2. Start a game against the computer. Choose a human for White and **Rohu G7** for Black, or reverse the colors to have Rohu move first.
+3. Try **10 minutes plus 5 seconds per move**. For graph MCTS experiments, select the separate Python research launcher and choose Mode A0.
 
 | Engine | Launcher |
 |---|---|
 | 0.8 | `engines\classic\rohu.exe` |
 | G4 | `engines\g4\Rohu-G4.exe` |
 | G5 | `engines\g5\Rohu-G5.exe` |
+| G6 | `engines\g6\Rohu-G6.exe` |
+| G6 Joint Native (standalone) | `engines\g6-joint\Rohu-G6-Native.exe` |
+| G7 (standalone) | `engines\g7\Rohu-G7.exe` |
+| G6 Joint (Python research launcher) | `engines\g6-joint\Rohu-G6-Joint.exe` |
 
-Keep the executables in their build folders. The G4 and G5 launchers use the adjacent Python scripts, native libraries, trained weights and the project’s `.venv`. If an executable is missing, rerun `.\build.cmd` from `rohu`.
+**G6 Joint Native** embeds its trained weights and settings. You can move the EXE on its own. Keep the Python launchers in their build folders with the native libraries, trained weights and the project’s `.venv`. The Joint research launcher also reads the shared G6 directory and `experiments/g6-joint/tuned.json`. If an executable is missing, rerun `.\build.cmd` from `rohu`.
 
 ### Try UCI from the terminal
 
@@ -115,7 +125,7 @@ For a breakdown of that position, run `.\.venv\Scripts\python.exe engines\g5\exp
 
 ## Development history
 
-Only 0.8, G4 and G5 have runnable source in this repository. Earlier milestones are summarized here to show how the hypothesis evolved.
+Only 0.8, G4, G5 and G6 have runnable source in this repository. Earlier milestones are summarized here to show how the hypothesis evolved.
 
 | Milestone | Main change |
 |---|---|
@@ -130,3 +140,6 @@ Only 0.8, G4 and G5 have runnable source in this repository. Earlier milestones 
 | G3 | Moved graph construction and MCTS to C++, added attention pooling, value-head disagreement and selective exploration. Scored 81.2% against G2 on the clock. |
 | G4 | Trained graph layers and edge attention end to end on 500,000 positions. Added tactical search, information gain and persistent trees. |
 | G5 | Added incremental links, two independent value estimators trained on a million positions, learned instability, graph-based exchanges and transposition reuse. |
+| G6 | Combined graph-guided root ordering and clock allocation with classical search. Added shared graph features for value, risk and error prediction in MCTS. |
+| G6 Joint | Trained the encoder and heads together, tuned four parameters with SPSA and ran paired tests on 520 openings. |
+| G7 | Trained a predictor of signed improvement from doubling search, added a response cap and ran paired games against G6 Native and 0.8. |

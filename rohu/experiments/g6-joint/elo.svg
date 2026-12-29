@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 462" role="img" aria-labelledby="heading">
+<title id="heading">Rohu G6 Joint Elo differences and paired 95% intervals</title>
+<rect width="960" height="462" fill="#fafbf9"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#183039">
+<text x="28" y="36" font-size="24" text-anchor="start" fill="#183039" font-weight="600">Rohu G6 Joint  /  Relative Elo</text>
+<text x="28" y="63" font-size="16" text-anchor="start" fill="#183039" font-weight="400">1,040 games per row  ·  95% intervals from resampling 520 opening pairs</text>
+<text x="28" y="104" font-size="16" text-anchor="start" fill="#183039" font-weight="600">Opponent</text>
+<text x="925" y="104" font-size="16" text-anchor="end" fill="#183039" font-weight="600">Elo difference  [95% CI]</text>
+<path d="M283.0 115V427" stroke="#d8e0de" stroke-width="1.5"/>
+<text x="283.0" y="104" font-size="15" text-anchor="middle" fill="#183039" font-weight="400">-50</text>
+<path d="M381.0 115V427" stroke="#d8e0de" stroke-width="1.5"/>
+<text x="381.0" y="104" font-size="15" text-anchor="middle" fill="#183039" font-weight="400">-25</text>
+<path d="M479.0 115V427" stroke="#718183" stroke-width="1.5"/>
+<text x="479.0" y="104" font-size="15" text-anchor="middle" fill="#183039" font-weight="400">0</text>
+<path d="M577.0 115V427" stroke="#d8e0de" stroke-width="1.5"/>
+<text x="577.0" y="104" font-size="15" text-anchor="middle" fill="#183039" font-weight="400">+25</text>
+<path d="M675.0 115V427" stroke="#d8e0de" stroke-width="1.5"/>
+<text x="675.0" y="104" font-size="15" text-anchor="middle" fill="#183039" font-weight="400">+50</text>
+<text x="28" y="145" font-size="17" text-anchor="start" fill="#183039" font-weight="600">Classical core</text>
+<text x="28" y="165" font-size="15" text-anchor="start" fill="#4d656c" font-weight="400">350 ms + 4 ms</text>
+<path d="M499.95469172291484 148H628.8926811120364" stroke="#00785d" stroke-width="4"/>
+<path d="M499.95469172291484 141v14 M628.8926811120364 141v14" stroke="#00785d" stroke-width="2"/>
+<circle cx="564.2328145218253" cy="148" r="7" fill="#00785d"/>
+<text x="925" y="154" font-size="17" text-anchor="end" fill="#00785d" font-weight="600">+21.7   [+5.3, +38.2]</text>
+<text x="28" y="207" font-size="17" text-anchor="start" fill="#183039" font-weight="600">Same engine, entropy off</text>
+<text x="28" y="227" font-size="15" text-anchor="start" fill="#4d656c" font-weight="400">350 ms + 4 ms</text>
+<path d="M513.0557835189944 210H646.1489231053596" stroke="#00785d" stroke-width="4"/>
+<path d="M513.0557835189944 203v14 M646.1489231053596 203v14" stroke="#00785d" stroke-width="2"/>
+<circle cx="580.0213572340048" cy="210" r="7" fill="#00785d"/>
+<text x="925" y="216" font-size="17" text-anchor="end" fill="#00785d" font-weight="600">+25.8   [+8.7, +42.6]</text>
+<text x="28" y="269" font-size="17" text-anchor="start" fill="#183039" font-weight="600">Classical core</text>
+<text x="28" y="289" font-size="15" text-anchor="start" fill="#4d656c" font-weight="400">6,000 nodes per move</text>
+<path d="M391.1374640029385 272H524.8520871123427" stroke="#465f78" stroke-width="4"/>
+<path d="M391.1374640029385 265v14 M524.8520871123427 265v14" stroke="#465f78" stroke-width="2"/>
+<circle cx="458.0453082770851" cy="272" r="7" fill="#465f78"/>
+<text x="925" y="278" font-size="17" text-anchor="end" fill="#465f78" font-weight="600">-5.3   [-22.4, +11.7]</text>
+<text x="28" y="331" font-size="17" text-anchor="start" fill="#183039" font-weight="600">Original 0.8</text>
+<text x="28" y="351" font-size="15" text-anchor="start" fill="#4d656c" font-weight="400">Python Joint · 1 s + 15 ms</text>
+<path d="M289.2034898075516 334H412.1585763018571" stroke="#b94038" stroke-width="4"/>
+<path d="M289.2034898075516 327v14 M412.1585763018571 327v14" stroke="#b94038" stroke-width="2"/>
+<circle cx="350.28074867063754" cy="334" r="7" fill="#b94038"/>
+<text x="925" y="340" font-size="17" text-anchor="end" fill="#b94038" font-weight="600">-32.8   [-48.4, -17.1]</text>
+<text x="28" y="393" font-size="17" text-anchor="start" fill="#183039" font-weight="600">Original 0.8</text>
+<text x="28" y="413" font-size="15" text-anchor="start" fill="#4d656c" font-weight="400">Native Joint · 1 s + 15 ms</text>
+<path d="M488.1670927296597 396H601.115731588674" stroke="#00785d" stroke-width="4"/>
+<path d="M488.1670927296597 389v14 M601.115731588674 389v14" stroke="#00785d" stroke-width="2"/>
+<circle cx="544.5287636419397" cy="396" r="7" fill="#00785d"/>
+<text x="925" y="402" font-size="17" text-anchor="end" fill="#00785d" font-weight="600">+16.7   [+2.3, +31.2]</text>
+<text x="479" y="448" font-size="15" text-anchor="middle" fill="#183039" font-weight="400">← Opponent stronger                    Joint stronger →</text>
+</g></svg>

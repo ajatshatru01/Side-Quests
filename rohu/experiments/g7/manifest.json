@@ -1,0 +1,14 @@
+{
+  "base": 500,
+  "inc": 8,
+  "workers": 5,
+  "hashes": {
+    "Rohu-G7.exe": "ddd161cef0452abbb37f772e7492e2690e1c4553ab96617857e421ab36cd60b4",
+    "Rohu-G6-Native.exe": "d4b019f752d20f291fd916ac49e983a65f6dc8567237a2ccc81eb99f33f15daa",
+    "rohu.exe": "fb1a72b00aa1a9f996e583c5e111908e031b195624303fe2fccc11e2ab84bf06",
+    "openings.json": "c23bd7105ee25976149c5d909c94cad018579dede5b858640b6c242281e13609",
+    "voc.hpp": "d1909f59aaa5e8864b4c6c623281beef47c6e6a981e812d23e6508f8a07a3ac3",
+    "main.cpp": "5a6577eb4a05473cf9c81113a3a0660b9035f540b58ef276ee05e8acdb5d7bc7",
+    "tournament.py": "dced18ab8e779df09061b95faf87346adecf5835702e44c8020553adc051d9f0"
+  }
+}

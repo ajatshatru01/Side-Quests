@@ -6,7 +6,7 @@ import torch.nn.functional as F
 torch.set_num_threads(4)
 torch.manual_seed(409)
 class Net(nn.Module):
-    def __init__(self):
+    def __init__(self, checkpoint='g4.pt'):
         super().__init__()
         self.embed=nn.Linear(22,48)
         self.layers=nn.ModuleList([nn.Linear(240,48) for _ in range(2)])
@@ -19,8 +19,8 @@ class Net(nn.Module):
         self.edge=nn.Parameter(torch.zeros(676))
         # Continue from the released G4 weights. The earlier pretraining
         # checkpoints are not required to evaluate or fine-tune this model.
-        self.load_state_dict(torch.load('g4.pt',weights_only=True))
-    def forward(self,x,rows,idx,key,m,attention=True):
+        self.load_state_dict(torch.load(checkpoint,weights_only=True))
+    def forward(self,x,rows,idx,key,m,attention=True,readout=False):
         b=len(x)
         # Normalize over all incoming relations and restore the original in-degree.
         dest=rows*64+idx//64%64
@@ -41,8 +41,9 @@ class Net(nn.Module):
         att=self.att(h).masked_fill(x[:,:,12:13]>0,-1e8).softmax(1)
         z=torch.cat([h.sum(1)/8,(att.transpose(1,2)@h).flatten(1)],1)
         v=(self.hidden(z).relu().view(b,4,24)*self.v).sum(2)+self.bias
-        return move[:,:,32]+.1*(move*self.context(z)[:,None]).sum(2),v.tanh()
-    def export(self):
+        result=move[:,:,32]+.1*(move*self.context(z)[:,None]).sum(2),v.tanh()
+        return (*result,z) if readout else result
+    def export(self, destination=None):
         parts=[]
         def emit(mod):
             parts.extend([mod.weight.detach().numpy().T.flatten(),mod.bias.detach().numpy()])
@@ -51,7 +52,11 @@ class Net(nn.Module):
         parts.append(np.zeros(28867-sum(p.size for p in parts),np.float32))
         for mod in (self.att,self.hidden,self.context):emit(mod)
         parts.extend([self.v.detach().numpy().flatten(),self.bias.detach().numpy(),self.edge.detach().clamp(-3,3).exp().numpy()])
-        np.concatenate(parts).astype('<f4').tofile('g4.bin')
+        packed=np.concatenate(parts).astype('<f4')
+        if destination is not None:
+            packed.tofile(destination)
+            return
+        packed.tofile('g4.bin')
         torch.save(self.state_dict(),'g4.pt')
 def batches(i):
     with np.load(f'cache/{i}.npz') as d:

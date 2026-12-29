@@ -21,6 +21,7 @@ venv/
 .ruff_cache/
 
 # Local snapshots, training corpora and scratch output
+/notes/
 /.rohu-local/
 /data/
 /build/

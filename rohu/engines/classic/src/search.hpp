@@ -44,6 +44,11 @@ struct SearchOptions {
 };
 
 struct SearchLimits {
+#ifdef ROHU_G8
+    bool dynamic_stop = false, trace_steps = false;
+    double root_voc = 0, root_entropy = 0;
+    int stop_scale = 1000;
+#endif
     // Optional quiet root ordering hints indexed by from * 64 + to.
     const int* root_order = nullptr;
     int max_depth = MAX_PLY - 1;

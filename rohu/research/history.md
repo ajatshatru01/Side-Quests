@@ -19,6 +19,8 @@ Each row links to the surviving evidence. A prediction benchmark, a controlled i
 | [Stockfish 19 calibration](../experiments/g7/stockfish19/README.md) | Six opponent settings, three clocks and a separate lower-load repeat. | 1,920 games. Local estimate 2,519 [2,481, 2,557] at 10 s + 100 ms. Shortest-clock G7 flags fell from 109 to zero with lower concurrency. No human rating conversion. |
 | [Study 01](studies/01-presearch/README.md) | Can a single board trigger more search without inspecting the other boards? | Reanalysis of the same 4,160 boards. The training-mean threshold beat matched random allocation by 0.0853 utility points per board. No new match evidence. |
 | [Study 02](studies/02-clock/README.md) | Does learned timing improve game score at comparable total spend? | 240 pilot games and 4,800 evaluation games. G7 scored +12.53 Elo [6.01, 19.06] against the calibrated constant G7 controller, with a 0.55% time increase inside the planned tolerance. H4 passed at this clock. |
+| [Study 03](studies/03-features/README.md) | Which graph and entropy inputs improve the selection of positions for deeper search? | 38,304 new search starts from 2,394 archived opening pairs. H2 and H3 remained unresolved under multiplicity-adjusted intervals. |
+| [Study 04](studies/04-stopping/README.md) | Does effort redistribution predict the value of another iteration and improve play? | 74,192 checkpoints, 240 pilot games and 4,800 evaluation games. Change prediction improved slightly beyond stability. Signed benefit and strength did not improve reliably. G8 versus G7 scored -1.52 Elo [-7.67, +4.71]. |
 
 ## From the original research questions to evidence
 

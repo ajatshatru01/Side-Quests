@@ -1,0 +1,10 @@
+{
+  "positions": 64,
+  "checked_steps": 233,
+  "parity_12000": 40,
+  "parity_50000": 16,
+  "clock_modes": true,
+  "explicit_limits": true,
+  "stop": true,
+  "forced": true
+}

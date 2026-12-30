@@ -1,0 +1,17 @@
+{
+  "scales": [
+    800,
+    1200,
+    1148
+  ],
+  "ratios": [
+    0.8851784430199384,
+    1.013182397639432,
+    0.9925576646134053
+  ],
+  "final_scale": 1161,
+  "validation_sd": 0.19188254286518683,
+  "validation_flags": 0,
+  "approx_pairs_for_10elo": 1397,
+  "fixed_node_agreements": 40
+}

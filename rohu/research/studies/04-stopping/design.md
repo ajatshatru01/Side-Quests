@@ -1,0 +1,26 @@
+# Study 04 | Learning when to stop during iterative deepening
+
+## Questions and scope
+
+1. Do changes in where the engine spends nodes carry predictive information after accounting for the current evaluation and move stability?
+2. At matched aggregate time, does a controller that updates after each completed depth score above G7?
+
+The first is a diagnostic of conditional predictive information on held-out traces. The second is the primary closed-loop experiment. The match compares the complete G8 stopping policy with native G7. It cannot by itself isolate an entropy feature.
+
+## Training and evaluation design
+
+Use the first eight randomly ordered boards in each of Study 03's 2,394 opening groups. Keep entire prefix families together. Use family IDs modulo five equal to 0 for test, 1 for validation and 2 through 4 for training. This separation applies to the new estimator. The upstream G7 system and historical experiments are already known. The boards come from past play, not a sample of all legal positions.
+
+Trace G7 from cleared tables for 100,000 nodes. At a completed non-mating depth of at least four after 1,000 through 50,000 nodes, predict the signed utility change from attempting one more iteration, with the common 100,000-node ceiling. A truncated attempt returns the last move, and a newly discovered mate may end the search early. Labels use the returned move. Score changed actions with Stockfish 19 restricted to the candidate, 8,000 nodes each, separate fresh games and a per-board cache of scored moves. Use mover-relative 50 tanh(cp/400), saturating mate at signed 10,000 cp. Retain unchanged choices and negative gains. Future work and next actions enter labels and diagnostics only.
+
+Measure the share of nodes spent under each legal root action over one iteration including aspiration retries and re-searches. Record the normalized Shannon entropy of this distribution, its signed decline, Jensen-Shannon divergence from the previous distribution and entropy decline per 1,000 nodes. These describe search effort. Alpha-beta bounds are not normalized move beliefs. The distributions also reflect move ordering, pruning and hash hits. Evaluate additional predictive information using the difference in held-out binary log loss in bits for next-move changes. Positive values indicate better prediction under the fitted model. This is not an exact estimate of conditional mutual information.
+
+Compare three nested feature sets. Static includes the G7 predicted gain, policy entropy, legal count, depth and cumulative nodes. Stability adds iteration work and growth, absolute score and score change, move change, stable streak, total switches and share spent on the leading move. Full adds the four effort-distribution measures. Use matched learner settings across these feature sets. Select the number of trees of the full signed-gain estimator by validation MSE, then apply the same count to each set. Keep evaluation families out of fitting and selection. Report paired opening-group bootstrap intervals for held-out differences. Stages sharing a position are dependent. These auxiliary diagnostics do not establish playing strength.
+
+## Fixed match design
+
+Use 2,400 fresh, distinct opening positions equally divided among 40 prefixes. Play both colors at 2 s + 30 ms, two concurrent games and one search thread per engine. The book generator uses seed 404002 and Study 02's balance and corpus exclusions plus every Study 02 start and Study 03 search board. A separate 120-pair pilot sets the stopping scale using elapsed times only. Freeze search models, settings, book and analysis before the first test game. No score-based stopping or changes after the freeze.
+
+Both engines use the G7 root predictor, strength 300, ordering 6189, hash 8 MiB and hard ceiling 500 ms. Control is the instrumented native G7 from Study 02 with base scale 1000. The treatment still respects G7's hard deadline. It adjusts the completed-iteration stopping threshold from the G7 half-budget rule to a fraction based on standardized predicted gain, clipped to [0.20, 0.88]. Keep the original stopping rule for depths below four or deadlines under 10 ms. Use the original rule for standalone depth, movetime and node searches. All feature and protocol overhead counts against time.
+
+Use 40 pilot pairs per scale at 800 and 1200, interpolate elapsed difference against log scale, validate a third scale on another 40 pairs and refit on all pilot elapsed differences. Clip calibration to [600,1500] thousandths. Count all ordinary flags, claimable draws and the 240-ply draw limit. Preserve and replay both colors on independently observed host suspension exceeding two seconds. Keep other referee failures documented and replay any incomplete pairs. Use two-sided paired sign flips and 50,000 opening-pair bootstrap resamples, with whole-prefix sensitivity. The primary success criterion requires a 95% score interval entirely above 50% and the entire 95% elapsed-time ratio interval within [0.99,1.01]. Report actual node counts, latency, completed depths and flags. A spending mismatch permits a deployed-policy comparison only. The previous study's pair SD of 0.235 suggests approximately 10 Elo resolution at 80% power for this sample, subject to changes in variance.

@@ -1,0 +1,39 @@
+{
+ "folds": [
+  [
+   "AdvanceCaro",
+   "KingsGambit",
+   "London",
+   "e4 e5"
+  ],
+  [
+   "Caro-Kann",
+   "QGD",
+   "Scandinavian",
+   "Sicilian"
+  ],
+  [
+   "Alapin",
+   "English",
+   "Grunfeld",
+   "KID"
+  ],
+  [
+   "Queen's Ind",
+   "Ruy Lopez",
+   "Slav",
+   "Winawer"
+  ]
+ ],
+ "n": 15905,
+ "mse": {
+  "B": 17.19529340526166,
+  "BC": 17.205766419415273,
+  "BN": 17.18396598141611,
+  "BH": 17.19260844151607,
+  "BCN": 17.18652266944499,
+  "BCNH": 17.1869142977285,
+  "basic": 17.205233067399593,
+  "G7": 17.185861474723684
+ }
+}

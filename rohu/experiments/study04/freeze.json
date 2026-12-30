@@ -1,0 +1,71 @@
+{
+  "frozen_utc": "2026-12-30T09:24:14.118586+00:00",
+  "pairs": 2400,
+  "workers": 2,
+  "stop_scale": 1161,
+  "strength": [
+    300,
+    300
+  ],
+  "order": 6189,
+  "hash_mib": 8,
+  "cap_ms": 500,
+  "clock_ms": [
+    2000,
+    30
+  ],
+  "book_seed": 404002,
+  "bootstrap_seed": 440322,
+  "python": "3.13.4",
+  "numpy": "2.3.0",
+  "chess": "1.11.2",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "cpu_count": 12,
+  "os": "Windows-11-10.0.26300-SP0",
+  "pilot": {
+    "scales": [
+      800,
+      1200,
+      1148
+    ],
+    "ratios": [
+      0.8851784430199384,
+      1.013182397639432,
+      0.9925576646134053
+    ],
+    "final_scale": 1161,
+    "validation_sd": 0.19188254286518683,
+    "validation_flags": 0,
+    "approx_pairs_for_10elo": 1397,
+    "fixed_node_agreements": 40
+  },
+  "hashes": {
+    "research/studies/04-stopping/analysis.py": "0f1c89e5fdce38fdccf4c0ea60fdc475a23c921edb9e0049460d44421c6972ab",
+    "research/studies/04-stopping/evaluation.py": "501e27036206eae1c79bf664906c1c3db2099688ed0f4c8a0345e3bc8c8050a4",
+    "research/studies/04-stopping/book04.py": "a0b92149a2e29250f1f7aefb1424bdfe7a786edd3b0dabe226bdb56c9f85f791",
+    "research/studies/04-stopping/traces.py": "07f984fb835b641c708683442bf406902f59f5ffbd5f1d3db5dd8ecd7348a688",
+    "research/studies/04-stopping/train.py": "93275a154f2cff99b1a5d90c6d7fa659e8c77d642137926ba8d391caaa50b3c9",
+    "research/studies/04-stopping/verify.py": "70bfdcbd64d7d867035b048d28ed0009ca6b1f424f825a83e37b82f6f965d689",
+    "research/studies/04-stopping/run.py": "c7383266003d97a78e0d25173978e61b794719fc7c86d5c77e3b94ab6e1e6d4e",
+    "research/studies/04-stopping/design.md": "15aad1ed314bb25771afdbcf84a5460156770e13184951fc5f9ba5c5795271bc",
+    "engines/g8/Rohu-G8.exe": "57333292c6f30c0da5424a6bf75b6d8e777cf0bcea720767cbf5ff211b186a1c",
+    "experiments/study02/G7-study02.exe": "d6f089d2870671faba8d6ac5381526593805366adae9eb1fb8ab0899cf1bd4b9",
+    "experiments/study04/traces.jsonl.gz": "197fa818fa1c820ce07f14b7a242f7f83ff7b9d8ad17314840137a8c692c25cf",
+    "experiments/study04/training.json": "f250d6ebc76e14f1cadb541bbdc68388466a4dd8b8cbe16aa47d2d15641ea80b",
+    "experiments/study04/checks.json": "4206951a84cf834b7156f66a6b3d4d500cad75117160b591498557985a100037",
+    "experiments/study04/book.json": "80e2e295c09fc9649424719b182d55c42521420a65889ac2146476d9ab44e253",
+    "experiments/study04/pilot.json": "ace231b419d7906ce2d1ee61fafcd4d21844f9348844bf76cec55fe468bccbd2",
+    "experiments/study04/pilot.jsonl.gz": "c992adda03f1c127b79f78fe37359dac729f642bcf3406de51db933b8f208af0",
+    "experiments/study04/pilot-results.json": "ebcc9e8f4d63ade4e50804c95c0b132d94dace718e499b3ac071cbaf882b7a4c",
+    "engines/g7/main.cpp": "66bb75f08f7ae46b4536a5e727653bf5254f0e959fa1a44865aaead5b5966efc",
+    "engines/g7/voc.hpp": "d1909f59aaa5e8864b4c6c623281beef47c6e6a981e812d23e6508f8a07a3ac3",
+    "engines/g7/tournament.py": "dced18ab8e779df09061b95faf87346adecf5835702e44c8020553adc051d9f0",
+    "engines/g6/joint.f32": "1afbbedbb99b5f8b2af55176d4ea504a93b8acaa3f9ef6dd23491651a5d66cca",
+    "engines/classic/src/search.cpp": "73f81480fed5aba49b7c2b87a836b6dcf27c8da1a65aaeb546ddd6ea18b4a464",
+    "engines/classic/src/search.hpp": "9667f290658adfe07c87e0a70edc5e4d7523112fcb086c67985684677e1fff6d",
+    "engines/g8/build.cmd": "00a5913dc6a0cc773da33bdc2c1ef0c7c31d31281be2fdc55dfcf44747a535db",
+    "engines/g8/stopping.hpp": "f3ac0cb8ab3c2c92dc81514d67bc32d5ffd96f78ee8226d75cbfd81f0ff2a139",
+    "engines/g8/model.hpp": "b316288ad1590c65bc1ac7897aded8e0539f42d4945c64b48323854fd96d0a10",
+    "research/studies/02-clock/openings.py": "4fcd20d5effc29fed7c67bfb7d50afef1d1e70f5bdc65cf2799f0a217e9d12e5"
+  }
+}

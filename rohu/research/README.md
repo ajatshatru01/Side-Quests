@@ -1,5 +1,9 @@
 # Rohu research
 
+**[Study 04](studies/04-stopping/README.md) tested a learned stopping rule during search.** Effort redistribution modestly improved prediction of move changes. G8 Experimental scored 49.78% against G7 at matched time over 4,800 games (-1.52 Elo, 95% interval -7.67 to +4.71). G7 remains the playing baseline.
+
+**[Study 03](studies/03-features/README.md) tested H2 and H3 on 38,304 positions.** Graph counts and network outputs improved the estimated benefit of extra search by 0.02994 utility points per board over a material-aware baseline. Adding policy entropy changed it by -0.00664. Both adjusted intervals included zero. The separate contributions remain unresolved.
+
 **[Study 02](studies/02-clock/README.md) supports H4 at 2 s + 30 ms.** Adaptive G7 scored 51.80% over 4,800 games versus a calibrated constant controller using the same neural network and search. The estimated gain was +12.53 Elo [6.01, 19.06]. It spent 0.55% more time, within the prespecified 1% tolerance, and searched 1.02% fewer nodes. This contrast isolates the timing policy as a whole. H2 and H3, concerning graph features and explicit entropy separately, remain open.
 
 **Can a system tell which decisions deserve more thinking before doing the extra work?**
@@ -17,6 +21,8 @@ The experiment measures a teacher's assessment of the chosen move. It reuses 4,1
 | What has Rohu tried, from classical search to G7? | [Evidence register](history.md) |
 | Can the deployed predictor identify promising boards individually? | [Study 01 and reproducible analysis](studies/01-presearch/README.md) |
 | Does allocating time by predicted benefit improve game results? | [Study 02 findings](studies/02-clock/README.md) and [original protocol](protocols/02-clock.md) |
+| Which features help rank positions for additional search? | [Study 03 findings](studies/03-features/README.md) and [analysis plan](studies/03-features/plan.md) |
+| Can the engine learn when to stop during search? | [Study 04 findings](studies/04-stopping/README.md) and [dynamic information measures](studies/04-stopping/methods.md) |
 | Where are the original matches and model files? | [Experiment archive](../experiments/README.md) and [engine overview](../README.md) |
 
 ## Research practice

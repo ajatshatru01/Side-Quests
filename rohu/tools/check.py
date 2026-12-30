@@ -23,6 +23,7 @@ def main():
     run("classic", "tools/regression.py")
     run("g6", "verify.py")
     run("g7", "verify.py")
+    run("g8", "smoke.py")
     for path in (classic, ENGINES / "g4/Rohu-G4.exe", ENGINES / "g5/Rohu-G5.exe"):
         engine = chess.engine.SimpleEngine.popen_uci(str(path))
         try:

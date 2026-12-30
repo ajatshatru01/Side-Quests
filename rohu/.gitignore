@@ -34,6 +34,7 @@ venv/
 *.tmp
 *.npy
 *.npz
+!/experiments/study04/holdout.npz
 *.pt
 *.pth
 *.onnx

@@ -10,11 +10,18 @@ namespace joint {
 #include "voc.hpp"
 static Config cfg{Hybrid,0,96,0,0,-1,defaultOrder,1650,250,defaultEntropy,defaultGain,defaultRisk,2000,1000};
 static int cap=500, strength=300, diagnostics=0;
+#ifdef ROHU_G8
+// Study 04 elapsed-time pilot. G7 builds do not expose this control.
+static int stopMode=1, stopScale=1161, trace=0;
+#endif
 #ifdef ROHU_STUDY02
 static int baseScale=1000;
 #endif
 struct Option { const char* name; int* value; int lo,hi; };
 static Option options[] = {
+#ifdef ROHU_G8
+    {"LearnedStop",&stopMode,0,1}, {"StopScale",&stopScale,400,1800}, {"TraceSteps",&trace,0,1},
+#endif
 #ifdef ROHU_STUDY02
     {"BaseScale",&baseScale,500,2000},
 #endif
@@ -22,7 +29,11 @@ static Option options[] = {
     {"Order",&cfg.order,0,50000}, {"Diagnostics",&diagnostics,0,1}
 };
 void identify(){
+#ifdef ROHU_G8
+    std::cout<<"id name Rohu G8 Experimental\nid author Rohu Project\n";
+#else
     std::cout<<"id name Rohu G7\nid author Rohu Project\n";
+#endif
     for(const auto& o:options)
         std::cout<<"option name "<<o.name<<" type spin default "<<*o.value<<" min "<<o.lo<<" max "<<o.hi<<"\n";
 }
@@ -74,6 +85,13 @@ void play(Board& b,SearchLimits limits){
     for(int c=0;c<4;++c)for(auto edges:root.links.in[c])x[5+c]+=popcount(edges);
     const double mean[]={mean0,mean1,mean2}, sd[]={sd0,sd1,sd2};
     double voc=predict(x);
+#ifdef ROHU_G8
+    limits.dynamic_stop=clock && stopMode;
+    limits.trace_steps=trace;
+    limits.root_voc=voc;
+    limits.root_entropy=root.entropy;
+    limits.stop_scale=stopScale;
+#endif
     double z=(voc-mean[bucket])/std::max(1e-6,sd[bucket]);
     double mult=std::clamp(1+.001*strength*z,.55,1.75);
     if(clock){

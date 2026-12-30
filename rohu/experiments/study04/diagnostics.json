@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "monitored": 266111,
+    "comparable": 257765,
+    "below_training": 1656,
+    "above_training": 129082,
+    "higher": 90737,
+    "breaks": 174899,
+    "soft_break_before_half_wall": 15880,
+    "unfinished_tail": 82800,
+    "lower": 159414,
+    "same": 7614,
+    "excluded": 8346
+  },
+  "observed_nodes": 20182219108,
+  "tail_nodes": 5161145205,
+  "tail_share": 0.25572733986195706
+}

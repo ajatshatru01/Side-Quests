@@ -14,6 +14,9 @@
 #include <sstream>
 #include <string>
 #include <vector>
+#ifdef ROHU_G8
+#include "stopping.hpp"
+#endif
 
 namespace rohu {
 namespace search {
@@ -125,6 +128,9 @@ struct RootLine {
 };
 
 struct SearchContext {
+#ifdef ROHU_G8
+    stopping::Monitor monitor;
+#endif
     const int* root_order = nullptr;
     Square own_pivot = SQ_NONE, enemy_pivot = SQ_NONE;
     int ordered = 0, extended = 0;
@@ -429,6 +435,9 @@ int negamax(Board& board, SearchContext& ctx, int depth, int alpha, int beta, in
         // A small wider root window permits exact scores for close alternatives.
         // Keep the real alpha for minimax, TT bounds and cutoff decisions.
         const int saved_alpha = alpha;
+#ifdef ROHU_G8
+        const auto before_child = ctx.nodes;
+#endif
         if (ply == 0 && ctx.reuse_margin && depth >= 3)
             alpha = std::max(-eval::INF_SCORE, alpha - ctx.reuse_margin);
         bool reduced_only = false;
@@ -469,6 +478,9 @@ int negamax(Board& board, SearchContext& ctx, int depth, int alpha, int beta, in
         board.unmake_move(m);
         if (ctx.stopped) return 0;
 
+#ifdef ROHU_G8
+        if (ply==0) ctx.monitor.add(m,ctx.nodes-before_child);
+#endif
         if (ctx.entropy_active && ply == 1 && pv_node && score < beta) {
             // From the root's perspective, a fail-low for the opponent is a
             // lower bound. Give it the maximum plausible probability. Reduced
@@ -1088,6 +1100,9 @@ SearchResult go(Board& board, const SearchLimits& limits, bool print_uci) {
         return result;
     }
     result.best_move = legal[0];
+#ifdef ROHU_G8
+    ctx.monitor.moves=&legal;
+#endif
 
     if (drawn(board)) {
         if (print_uci) {
@@ -1155,6 +1170,18 @@ SearchResult go(Board& board, const SearchLimits& limits, bool print_uci) {
         if (!limits.infinite && (result.score >= eval::MATE_BOUND || result.score <= -eval::MATE_BOUND)) {
             break;
         }
+#ifdef ROHU_G8
+        if (limits.dynamic_stop || limits.trace_steps) {
+            ctx.monitor.update(limits,result,d,ctx.elapsed_ms());
+        }
+        if (limits.dynamic_stop && d>=4 && ctx.time_budget_ms>=10) {
+            if (ctx.elapsed_ms() >= ctx.monitor.deadline) {
+                ctx.monitor.decision=1;
+                break;
+            }
+            continue;
+        }
+#endif
         if (ctx.time_budget_ms >= 0 && ctx.elapsed_ms() >= ctx.time_budget_ms / 2 && d >= 1) {
             break;
         }
@@ -1180,7 +1207,11 @@ SearchResult go(Board& board, const SearchLimits& limits, bool print_uci) {
             eval::EntropyMetrics ent = eval::compute_entropy(board);
             print_telemetry(root_frag, ent, time_mult, ctx.lmr_frag_delta, rerank, ctx);
         }
-#ifdef ROHU_STUDY02
+#ifdef ROHU_G8
+        if (limits.trace_steps || limits.dynamic_stop)
+            ctx.monitor.report(result);
+#endif
+#if defined(ROHU_STUDY02) || defined(ROHU_G8)
         write_line("info string totalnodes " + std::to_string(result.nodes));
 #endif
         write_line("bestmove " + result.best_move.to_uci());

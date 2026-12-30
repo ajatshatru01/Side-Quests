@@ -1,5 +1,9 @@
 # Reproducing the Rohu experiments
 
+[Study 04](../research/studies/04-stopping/README.md) reports stopping-model training and 4,800 games against G7. The [data archive](study04) includes training traces, the pilot and the frozen match.
+
+[Study 03](../research/studies/03-features/README.md) documents the fixed-budget feature comparisons. The [data](study03) include new search outcomes, model arrays, grouped validation results and per-opening comparisons.
+
 [Study 02](../research/studies/02-clock/README.md) documents the 4,800-game clock experiment. Its [data directory](study02) includes the frozen manifest, pilot, full per-move records, PGNs and summary statistics.
 
 See the [research register](../research/history.md) for the complete sequence through G7 and the [research index](../research/README.md) for theory, references and follow-up studies.

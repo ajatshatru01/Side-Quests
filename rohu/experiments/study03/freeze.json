@@ -1,0 +1,27 @@
+{
+ "utc": "2026-12-30T08:35:54.265693+00:00",
+ "seed": 330401,
+ "bootstrap_seed": 330402,
+ "positions": 38304,
+ "hashes": {
+  "research/studies/03-features/prepare.py": "cd40c58edd81ce739251a615a2a36de1e566bcaf9f52fceb29c434320b1a0201",
+  "research/studies/03-features/models.py": "5687761e037507262e875888974fb283b5a35c8a94ce1963f1bce2a1a41da285",
+  "research/studies/03-features/analyze.py": "89e69bfe874701d08389c32b9059faaaba8a2e67ebf4bbe3c84797057add44b3",
+  "research/studies/03-features/plan.md": "cc50893cb8355e0b61268cbd52ce9ee8f2aa6dee80c2299e6e99afd01b51b487",
+  "research/studies/03-features/collect.py": "f79d501e51a0a975286cd5b88cad4a24f9805ce4d6b1e145b961233013d250af",
+  "experiments/study03/models.json": "59910028e673118d2eb7a1cc9a6c73ac6e12bc6a52fdec1819d7b83fe9628b72",
+  "experiments/study03/validation.json": "f0091cd481625463ffe299cde1a81e64c9e5e147d06f3e089619e7f8fd452baf",
+  "experiments/study03/starts.json": "9e82eb3bbadf3620ed42a90014f3c899bc17c31a45be383a0d8056120dbc4d30",
+  "experiments/g7/labels.jsonl": "e5331e222753cd43805694ed507906471a61324a93a2399347eb8f5ad20a991a",
+  "experiments/study02/test.jsonl.gz": "fb267848706c29b8e01bf4676dff9f9ffca0b94127dc10b69875df7cbe45e8eb",
+  "experiments/study02/book.json": "ff1ecd50b5a1b94860999c7e6139c0c930cff431b69fb2e65867885cea0f6991",
+  "experiments/g6-joint/tuned.json": "01d127ec43aeb6a68594c679be951faae5c1cd34727ddacac84e99007b697326",
+  "research/studies/02-clock/openings.py": "4fcd20d5effc29fed7c67bfb7d50afef1d1e70f5bdc65cf2799f0a217e9d12e5",
+  "build/sf19/stockfish/stockfish-windows-x86-64-universal.exe": "45bc8e4969147db9c2eb533810637994619bff0eacc81ccfd9854394901bcbd0",
+  "engines/g6/uci.py": "e1ebd2ad4eb47bb75d1fa690540d1dc05195159935ecd740caae725b328a6bf1",
+  "engines/g7/label.py": "da231bdf30a5ce58cf6ee6b514c3782d1a1867999055a9a7602dc002b04146b8",
+  "engines/g6/rohu6.dll": "666265c38b8ba4a0beada5d0afa070230c5c5e3a2df8794f76f7b8cbd59e2434",
+  "engines/g4/inputs.dll": "d49c7563f6368c84c2ac077098d00784da177d79a2942f3fc06a37551ef2c153",
+  "engines/g6/joint.f32": "1afbbedbb99b5f8b2af55176d4ea504a93b8acaa3f9ef6dd23491651a5d66cca"
+ }
+}

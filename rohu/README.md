@@ -1,5 +1,11 @@
 # Rohu
 
+[Research Infrastructure](infrastructure/README.md) includes native paired matches, offline stopping-policy replay, calibration, live dashboards and auditable reports. See the [benchmark results](infrastructure/BENCHMARKS.md).
+
+**[Study 04](research/studies/04-stopping/README.md)** trained [G8 Experimental](engines/g8/README.md) to update its stopping decision after each completed search depth. In 4,800 games against G7 it scored 49.78% at matched time. G7 remains the recommended engine for play.
+
+[Study 03](research/studies/03-features/README.md) compares graph features and policy entropy at equal requested node budgets on 38,304 positions. Neither separate contribution was conclusive.
+
 [Research index](research/README.md) · [Evidence across generations](research/history.md) · [Pre-search computation study](research/studies/01-presearch/README.md)
 
 **[Study 02](research/studies/02-clock/README.md)** found that G7's learned clock policy scored 51.80% (+12.53 Elo) against the same G7 with calibrated constant scaling over 4,800 games at 2 seconds plus 30 ms. It spent 0.55% more time and met the planned 1% matching criterion.
@@ -110,6 +116,7 @@ After the [Windows build](#build-and-play), install a UCI chess GUI such as [En 
 | G6 | `engines\g6\Rohu-G6.exe` |
 | G6 Joint Native (standalone) | `engines\g6-joint\Rohu-G6-Native.exe` |
 | G7 (standalone) | `engines\g7\Rohu-G7.exe` |
+| G8 Experimental (standalone) | `engines\g8\Rohu-G8.exe` |
 | G6 Joint (Python research launcher) | `engines\g6-joint\Rohu-G6-Joint.exe` |
 
 **G6 Joint Native** embeds its trained weights and settings. You can move the EXE on its own. Keep the Python launchers in their build folders with the native libraries, trained weights and the project’s `.venv`. The Joint research launcher also reads the shared G6 directory and `experiments/g6-joint/tuned.json`. If an executable is missing, rerun `.\build.cmd` from `rohu`.
